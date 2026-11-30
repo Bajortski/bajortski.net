@@ -6,9 +6,6 @@
     <title>markov</title>
     <meta name="color-scheme" content="light dark">
     <script>
-      // Paint the correct background before the stylesheet arrives, otherwise the
-      // browser's default white canvas flashes on dark palettes. script.js removes
-      // this once the real CSS is active.
       try {
         const custom = JSON.parse(localStorage.getItem('customColors') || 'null');
         let bg = custom && (custom.background || custom.secondary);
@@ -29,15 +26,12 @@
   <div class="container">
     <div class="content">
       <div id="site-header"></div>
-
       <h2>bsky markov</h2>
-      <p>markov-chain anyone's bluesky posts. runs entirely in your browser, reading public posts straight from the account's pds. nothing is posted for you.</p>
-
+      <p>markov-chain anyone's tweets. runs entirely in browser only public data.</p>
       <form class="toolbar" id="load-form">
         <input type="text" id="handle" placeholder="handle, e.g. alice.bsky.social" autocomplete="off" autocapitalize="off" spellcheck="false">
         <button type="submit" id="load">load</button>
       </form>
-
       <div class="toolbar">
         <label class="inline">order
           <select id="order">
@@ -50,9 +44,7 @@
         <label class="inline"><input type="checkbox" id="replies" checked> replies</label>
         <button type="button" id="generate" disabled>generate</button>
       </div>
-
       <ul id="posts"><li class="muted">load an account to start.</li></ul>
-
       <p class="status" id="status">ready · <kbd>/</kbd> handle · <kbd>g</kbd> generate · <kbd>r</kbd> refetch · <kbd>1</kbd>–<kbd>3</kbd> order · <kbd>t</kbd> theme</p>
     </div>
   </div>
