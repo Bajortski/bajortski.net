@@ -63,8 +63,6 @@ select {
 kbd {
   font-family: var(--font-family);
   font-weight: var(--font-weight-medium);
-  border: var(--border-thickness) solid var(--text-color);
-  padding: 0 0.5ch;
 }
 
 @media (prefers-reduced-motion: reduce) {
