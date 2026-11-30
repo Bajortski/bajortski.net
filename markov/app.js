@@ -1,5 +1,5 @@
 const $ = id => document.getElementById(id);
-const state = { posts: null, did: null, handle: null, chain: null, chainKey: null, corpus: '' };
+const state = { posts: null, did: null, handle: null, avatar: Promise.resolve(null), chain: null, chainKey: null, corpus: '' };
 
 function setStatus(text) { $('status').firstChild.textContent = text + ' · '; }
 
@@ -24,10 +24,11 @@ async function load(actor, refresh) {
   try {
     setStatus(`resolving ${actor}`);
     const did = await resolveDid(actor);
+    const avatar = fetchAvatar(did).catch(() => null);
     const cached = !refresh && cacheGet(did);
     const posts = cached ? cached.posts : await fetchPosts(did, n => setStatus(`fetched ${n} posts`));
     if (!cached) cachePut(did, posts);
-    Object.assign(state, { posts, did, handle: actor.trim().replace(/^@/, ''), chainKey: null });
+    Object.assign(state, { posts, did, avatar, handle: actor.trim().replace(/^@/, ''), chainKey: null });
     history.replaceState(null, '', `${location.pathname}?h=${encodeURIComponent(state.handle)}`);
     setStatus(`${posts.length} posts from ${state.handle}${cached ? ' (cached, r refetches)' : ''}`);
     $('generate').disabled = false;
@@ -60,8 +61,8 @@ function postItem(text) {
   const copy = document.createElement('button');
   copy.type = 'button';
   copy.textContent = 'copy image';
-  const handle = state.handle;
-  copy.onclick = () => copyCard(text, handle).then(result => { copy.textContent = result; });
+  const { handle, avatar } = state;
+  copy.onclick = () => copyCard(text, handle, avatar).then(result => { copy.textContent = result; });
   actions.append(copy, Object.assign(document.createElement('span'), { textContent: `${text.length}/300` }));
   li.append(panel, actions);
   return li;

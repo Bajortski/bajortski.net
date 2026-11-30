@@ -45,6 +45,19 @@ async function fetchPosts(did, onPage) {
   return posts;
 }
 
+// Profile picture as an ImageBitmap, or null. Read from the PDS rather than cdn.bsky.app,
+// because the CDN sends no CORS headers and would taint the canvas.
+async function fetchAvatar(did) {
+  const pds = await resolvePds(did);
+  const rec = await getJSON(`${pds}/xrpc/com.atproto.repo.getRecord`,
+    { repo: did, collection: 'app.bsky.actor.profile', rkey: 'self' });
+  const avatar = rec.value.avatar || {};
+  const cid = (avatar.ref && avatar.ref.$link) || avatar.cid;
+  if (!cid) return null;
+  const r = await fetch(`${pds}/xrpc/com.atproto.sync.getBlob?${new URLSearchParams({ did, cid })}`);
+  return r.ok ? createImageBitmap(await r.blob()) : null;
+}
+
 function cleanTexts(posts, withReplies) {
   return posts
     .filter(p => withReplies || !p.r)

@@ -40,11 +40,24 @@ function cardLayout(ctx, text) {
   const { width, pad } = CARD;
   ctx.font = `400 20px ${CARD.font}`;
   const lines = wrapLines(ctx, text, width - pad * 4);
-  const head = 48, body = lines.length * 28 + pad * 2, foot = 40;
+  const head = 56, body = lines.length * 28 + pad * 2, foot = 40;
   return { lines, head, body, foot, height: pad * 2 + head + body + foot };
 }
 
-function drawCard(text, handle, link) {
+// Square-cropped avatar (if any) then the handle, vertically centred on midY.
+function drawHeader(ctx, handle, avatar, left, midY) {
+  const size = 36;
+  if (avatar) {
+    const side = Math.min(avatar.width, avatar.height);
+    const sx = (avatar.width - side) / 2, sy = (avatar.height - side) / 2;
+    ctx.drawImage(avatar, sx, sy, side, side, left, midY - size / 2, size, size);
+    left += size + 12;
+  }
+  ctx.font = `700 18px ${CARD.font}`;
+  ctx.fillText(`@${handle}`, left, midY);
+}
+
+function drawCard(text, handle, link, avatar) {
   const ctx = document.createElement('canvas').getContext('2d');
   const { lines, head, body, foot, height } = cardLayout(ctx, text);
   const { width, pad, border, scale } = CARD;
@@ -66,8 +79,7 @@ function drawCard(text, handle, link) {
 
   ctx.fillStyle = fg;
   ctx.textBaseline = 'middle';
-  ctx.font = `700 18px ${CARD.font}`;
-  ctx.fillText(`@${handle}`, x + pad, y + head / 2);
+  drawHeader(ctx, handle, avatar, x + pad, y + head / 2);
   ctx.font = `400 20px ${CARD.font}`;
   lines.forEach((line, i) => ctx.fillText(line, x + pad, y + head + pad + 14 + i * 28));
   ctx.globalAlpha = 0.65;
@@ -77,10 +89,10 @@ function drawCard(text, handle, link) {
   return ctx.canvas;
 }
 
-async function cardBlob(text, handle) {
+async function cardBlob(text, handle, avatarPromise) {
   await Promise.all(['400 20px', '700 18px', '200 14px'].map(f => document.fonts.load(`${f} ${CARD.font}`)));
   const link = location.host + location.pathname.replace(/index\.html$/, '');
-  const canvas = drawCard(text, handle, link);
+  const canvas = drawCard(text, handle, link, await avatarPromise);
   return new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
 }
 
@@ -92,8 +104,8 @@ function downloadBlob(blob, name) {
 
 // Copies the card to the clipboard; where image copy isn't supported, downloads it instead.
 // Returns 'copied' or 'saved'.
-async function copyCard(text, handle) {
-  const blob = cardBlob(text, handle);
+async function copyCard(text, handle, avatar) {
+  const blob = cardBlob(text, handle, avatar);
   try {
     // Safari wants the ClipboardItem built synchronously inside the click, holding a promise.
     await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
