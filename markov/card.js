@@ -67,7 +67,6 @@ function drawCard(text, handle, link) {
   ctx.fillStyle = fg;
   ctx.textBaseline = 'middle';
   ctx.font = `700 18px ${CARD.font}`;
-
   ctx.fillText(`@${handle}`, x + pad, y + head / 2);
   ctx.font = `400 20px ${CARD.font}`;
   lines.forEach((line, i) => ctx.fillText(line, x + pad, y + head + pad + 14 + i * 28));
