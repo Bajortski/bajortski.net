@@ -59,14 +59,10 @@ function postItem(text) {
   actions.className = 'post-actions';
   const copy = document.createElement('button');
   copy.type = 'button';
-  copy.textContent = 'copy';
-  copy.onclick = () => navigator.clipboard.writeText(text).then(() => { copy.textContent = 'copied'; });
-  const compose = document.createElement('a');
-  compose.href = `https://bsky.app/intent/compose?text=${encodeURIComponent(text)}`;
-  compose.target = '_blank';
-  compose.rel = 'noopener';
-  compose.textContent = 'open in composer';
-  actions.append(copy, compose, Object.assign(document.createElement('span'), { textContent: `${text.length}/300` }));
+  copy.textContent = 'copy image';
+  const handle = state.handle;
+  copy.onclick = () => copyCard(text, handle).then(result => { copy.textContent = result; });
+  actions.append(copy, Object.assign(document.createElement('span'), { textContent: `${text.length}/300` }));
   li.append(panel, actions);
   return li;
 }
