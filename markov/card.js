@@ -62,13 +62,11 @@ function drawCard(text, handle, link) {
   ctx.beginPath();
   ctx.moveTo(x, y + head); ctx.lineTo(x + w, y + head);
   ctx.moveTo(x, y + head + body); ctx.lineTo(x + w, y + head + body);
-  ctx.font = `700 18px ${CARD.font}`;
-  const tag = 'markov', tagX = x + w - ctx.measureText(tag).width - pad * 2;
-  ctx.moveTo(tagX, y); ctx.lineTo(tagX, y + head);
   ctx.stroke();
+
   ctx.fillStyle = fg;
   ctx.textBaseline = 'middle';
-  ctx.fillText(tag, tagX + pad, y + head / 2);
+  ctx.font = `700 18px ${CARD.font}`;
 
   ctx.fillText(`@${handle}`, x + pad, y + head / 2);
   ctx.font = `400 20px ${CARD.font}`;
