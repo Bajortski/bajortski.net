@@ -84,3 +84,10 @@ kbd {
 .toolbar input[type=number] { flex: 0 0 8ch; width: 8ch; }
 .toolbar label.inline { display: flex; gap: 1ch; width: auto; align-items: center; font-weight: 400; }
 kbd { font-family: inherit; font-weight: 500; }
+
+/* ---------- discord-markov ---------- */
+.dropzone p { margin-bottom: calc(var(--line-height) / 2); }
+.dropzone.dragover { background: var(--text-color); color: var(--background-color); }
+.dropzone.dragover button { border-color: var(--background-color); color: var(--background-color); background: var(--text-color); }
+#scope { max-width: 20ch; text-overflow: ellipsis; }
+.offline-ok { color: var(--text-color); font-weight: 400; }

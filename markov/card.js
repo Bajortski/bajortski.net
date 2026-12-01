@@ -91,7 +91,7 @@ function drawCard(text, handle, link, avatar) {
 
 async function cardBlob(text, handle, avatarPromise) {
   await Promise.all(['400 20px', '700 18px', '200 14px'].map(f => document.fonts.load(`${f} ${CARD.font}`)));
-  const link = location.host + location.pathname.replace(/index\.html$/, '');
+  const link = location.host ? location.host + location.pathname.replace(/index\.html$/, '') : 'bajortski.net';
   const canvas = drawCard(text, handle, link, await avatarPromise);
   return new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
 }

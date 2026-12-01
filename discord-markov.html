@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="author" content="Bajortski">
+  <title>discord markov</title>
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const custom = JSON.parse(localStorage.getItem('customColors') || 'null');
+      let bg = custom && (custom.background || custom.secondary);
+      if (!bg) {
+        const theme = localStorage.getItem('theme');
+        const dark = theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        bg = dark ? '#000' : '#fff';
+      }
+      document.documentElement.style.backgroundColor = bg;
+    } catch (e) { /* storage unavailable: accept the default canvas */ }
+  </script>
+  <link rel="stylesheet" href="stylesheet.css"/>
+  <link rel="stylesheet" href="markov/markov.css?v=2026120101"/>
+  <link rel="icon" type="image/x-icon" href="images/muppet-header.svg"/>
+  <script src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <div id="site-header"></div>
+      <h2>discord markov</h2>
+      <p>markov-chain your own discord messages from a data package. runs completely offline in your browser — turn off your internet before loading your files if you want to be sure.</p>
+      <p class="muted" id="network-note">network: checking</p>
+      <div class="panel dropzone" id="dropzone">
+        <p>drop your discord package <code>.zip</code> or unzipped folder here</p>
+        <div class="toolbar">
+          <button type="button" id="pick-zip">choose zip</button>
+          <button type="button" id="pick-dir">choose folder</button>
+          <input type="file" id="zip-input" accept=".zip,application/zip,.json,.csv" hidden>
+          <input type="file" id="dir-input" webkitdirectory multiple hidden>
+        </div>
+      </div>
+      <details>
+        <summary>how to get your discord data package</summary>
+        <p>in discord: user settings -> data &amp; privacy -> request all of my data. discord emails you a zip file once it's ready. nothing here is uploaded or saved to storage — closing this tab clears everything.</p>
+      </details>
+      <div class="toolbar">
+        <label class="inline">order
+          <select id="order">
+            <option value="1">1 · unhinged</option>
+            <option value="2" selected>2 · balanced</option>
+            <option value="3">3 · coherent</option>
+          </select>
+        </label>
+        <label class="inline">count <input type="number" id="count" min="1" max="50" value="10"></label>
+        <label class="inline">scope
+          <select id="scope" disabled>
+            <option value="all">all messages</option>
+          </select>
+        </label>
+        <button type="button" id="generate" disabled>generate</button>
+      </div>
+      <ul id="posts"><li class="muted">load a discord data package to start.</li></ul>
+      <p class="status" id="status">ready · <kbd>o</kbd> zip · <kbd>f</kbd> folder · <kbd>g</kbd> generate · <kbd>1</kbd>–<kbd>3</kbd> order · <kbd>t</kbd> theme</p>
+    </div>
+  </div>
+  <script src="markov/chain.js?v=2026120101"></script>
+  <script src="markov/discord.js?v=2026120101"></script>
+  <script src="markov/card.js?v=2026120101"></script>
+  <script src="markov/discord-app.js?v=2026120101"></script>
+</body>
