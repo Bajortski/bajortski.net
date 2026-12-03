@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="author" content="Toast Bajortski">
+  <title>wiki</title>
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const custom = JSON.parse(localStorage.getItem('customColors') || 'null');
+      let bg = custom && (custom.background || custom.secondary);
+      if (!bg) {
+        const theme = localStorage.getItem('theme');
+        const dark = theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        bg = dark ? '#000' : '#fff';
+      }
+      document.documentElement.style.backgroundColor = bg;
+    } catch (e) { /* storage unavailable: accept the default canvas */ }
+  </script>
+  <link rel="stylesheet" href="stylesheet.css"/>
+  <link rel="stylesheet" href="wiki/wiki.css?v=2026120301"/>
+  <link rel="icon" type="image/x-icon" href="images/muppet-header.svg"/>
+  <script src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <div id="site-header"></div>
+      <nav class="toolbar wiki-nav" aria-label="wiki navigation">
+        <a href="wiki.html?p=main-page" id="nav-main">main page</a>
+        <a href="wiki.html?p=_all" id="nav-all">all pages</a>
+        <a href="wiki.html?p=_tags" id="nav-tags">tags</a>
+        <button type="button" id="nav-random" class="wiki-link-btn">random</button>
+      </nav>
+      <form class="toolbar" id="wiki-search-form" role="search">
+        <input type="search" id="wiki-search" placeholder="search wiki" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <button type="submit">search</button>
+      </form>
+      <main id="wiki-main">
+        <h1 id="wiki-title">wiki</h1>
+        <p class="muted" id="wiki-meta"></p>
+        <div id="wiki-toc"></div>
+        <article id="wiki-body"></article>
+        <section id="wiki-backlinks"></section>
+      </main>
+      <p class="status" id="status">loading · <kbd>/</kbd> search · <kbd>a</kbd> all · <kbd>r</kbd> random · <kbd>m</kbd> main · <kbd>t</kbd> theme</p>
+    </div>
+  </div>
+  <script src="wiki/render.js?v=2026120301"></script>
+  <script src="wiki/app.js?v=2026120301"></script>
+</body>
