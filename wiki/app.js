@@ -22,12 +22,12 @@ function setNavSelected(target) {
   const map = {
     'main-page': 'nav-main',
     '_all': 'nav-all',
-    '_tags': 'nav-tags'
+    '_categories': 'nav-categories'
   };
-  for (const id of ['nav-main', 'nav-all', 'nav-tags']) {
+  for (const id of ['nav-main', 'nav-all', 'nav-categories']) {
     const el = $(id);
     if (!el) continue;
-    const active = map[target] === id || (target.startsWith('_tags:') && id === 'nav-tags');
+    const active = map[target] === id || (target.startsWith('_categories:') && id === 'nav-categories');
     if (active) el.setAttribute('aria-current', 'page');
     else el.removeAttribute('aria-current');
   }
@@ -44,7 +44,7 @@ async function loadWiki() {
     const mdRes = await fetch(`wiki/pages/${file}`);
     if (!mdRes.ok) throw new Error(`failed to load ${file}`);
     const raw = await mdRes.text();
-    const { meta, body } = parseFrontmatter(raw);
+    const { meta, body } = parsePageMeta(raw);
     const title = meta.title || slug.replace(/-/g, ' ');
     return { slug, file, title, meta, body, links: new Set() };
   }));
@@ -60,7 +60,7 @@ async function loadWiki() {
   }
 
   for (const page of loaded) {
-    renderMarkdown(page.body, { pages: state.pages, currentSlug: page.slug, links: page.links });
+    renderWikitext(page.body, { pages: state.pages, currentSlug: page.slug, links: page.links });
     for (const target of page.links) {
       if (target !== page.slug && state.backlinks.has(target)) {
         state.backlinks.get(target).push(page.slug);
@@ -69,9 +69,10 @@ async function loadWiki() {
   }
 }
 
-function renderToc(toc) {
+function renderToc(toc, meta) {
   const host = $('wiki-toc');
-  if (toc.length < 2) { host.replaceChildren(); return; }
+  const show = !meta.noToc && (meta.forceToc ? toc.length >= 1 : toc.length >= 2);
+  if (!show) { host.replaceChildren(); return; }
   const items = toc.map(h =>
     `<li data-level="${h.level}"><a href="#${escapeHtml(h.id)}">${escapeHtml(h.text.toLowerCase())}</a></li>`
   ).join('');
@@ -83,7 +84,7 @@ function renderMeta(page) {
   if (page.meta.updated) parts.push(`updated ${escapeHtml(page.meta.updated)}`);
   if (page.meta.tags.length) {
     const links = page.meta.tags.map(t =>
-      `<a href="?p=${encodeURIComponent('_tags:' + slugify(t))}" data-wiki-slug="_tags:${escapeHtml(slugify(t))}">#${escapeHtml(t)}</a>`
+      `<a href="?p=${encodeURIComponent('_categories:' + slugify(t))}" data-wiki-slug="_categories:${escapeHtml(slugify(t))}">category:${escapeHtml(t.toLowerCase())}</a>`
     ).join(' ');
     parts.push(`<span class="wiki-tags">${links}</span>`);
   }
@@ -108,15 +109,15 @@ function renderPage(rawSlug) {
     $('wiki-title').textContent = rawSlug.replace(/-/g, ' ');
     $('wiki-meta').textContent = 'page not found';
     $('wiki-toc').replaceChildren();
-    $('wiki-body').innerHTML = `<p>no page at <code>wiki/pages/${escapeHtml(slug)}.md</code> yet. <a href="?p=main-page" data-wiki-slug="main-page">return to main page</a>.</p>`;
+    $('wiki-body').innerHTML = `<p>no page at <code>wiki/pages/${escapeHtml(slug)}.wiki</code> yet. <a href="?p=main-page" data-wiki-slug="main-page">return to main page</a>.</p>`;
     $('wiki-backlinks').replaceChildren();
-    document.title = `missing · wiki`;
+    document.title = 'missing · wiki';
     setStatus(`${state.order.length} pages · missing`);
     return;
   }
 
   const toc = [];
-  const html = renderMarkdown(page.body, {
+  const html = renderWikitext(page.body, {
     pages: state.pages,
     currentSlug: slug,
     toc
@@ -124,7 +125,7 @@ function renderPage(rawSlug) {
 
   $('wiki-title').textContent = page.title;
   renderMeta(page);
-  renderToc(toc);
+  renderToc(toc, page.meta);
   $('wiki-body').innerHTML = html;
   renderBacklinks(slug);
   document.title = `${page.title} · wiki`;
@@ -148,46 +149,46 @@ function renderAllPages() {
   setStatus(`${sorted.length} pages`);
 }
 
-function collectTags() {
-  const tags = new Map();
+function collectCategories() {
+  const cats = new Map();
   for (const page of state.pages.values()) {
     for (const raw of page.meta.tags) {
       const key = slugify(raw);
-      if (!tags.has(key)) tags.set(key, { name: raw, pages: [] });
-      tags.get(key).pages.push(page);
+      if (!cats.has(key)) cats.set(key, { name: raw, pages: [] });
+      cats.get(key).pages.push(page);
     }
   }
-  return tags;
+  return cats;
 }
 
-function renderTags(filterKey) {
-  const tags = collectTags();
+function renderCategories(filterKey) {
+  const cats = collectCategories();
   $('wiki-toc').replaceChildren();
   $('wiki-backlinks').replaceChildren();
 
   if (filterKey) {
-    const entry = tags.get(filterKey);
+    const entry = cats.get(filterKey);
     const list = entry ? entry.pages : [];
     const items = list.map(p =>
       `<li><a href="?p=${encodeURIComponent(p.slug)}" data-wiki-slug="${escapeHtml(p.slug)}">${escapeHtml(p.title)}</a></li>`
     ).join('');
-    $('wiki-title').textContent = `#${entry ? entry.name : filterKey}`;
+    $('wiki-title').textContent = `category:${entry ? entry.name.toLowerCase() : filterKey}`;
     $('wiki-meta').textContent = `${list.length} page${list.length === 1 ? '' : 's'}`;
-    $('wiki-body').innerHTML = list.length ? `<ul>${items}</ul>` : '<p>no pages with this tag.</p>';
-    document.title = `#${filterKey} · wiki`;
-    setStatus(`${list.length} tagged`);
+    $('wiki-body').innerHTML = list.length ? `<ul>${items}</ul>` : '<p>no pages in this category.</p>';
+    document.title = `category:${filterKey} · wiki`;
+    setStatus(`${list.length} in category`);
     return;
   }
 
-  const sorted = [...tags.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+  const sorted = [...cats.entries()].sort((a, b) => a[0].localeCompare(b[0]));
   const items = sorted.map(([key, info]) =>
-    `<li><a href="?p=${encodeURIComponent('_tags:' + key)}" data-wiki-slug="_tags:${escapeHtml(key)}">#${escapeHtml(info.name)}</a> <span class="muted">(${info.pages.length})</span></li>`
+    `<li><a href="?p=${encodeURIComponent('_categories:' + key)}" data-wiki-slug="_categories:${escapeHtml(key)}">category:${escapeHtml(info.name.toLowerCase())}</a> <span class="muted">(${info.pages.length})</span></li>`
   ).join('');
-  $('wiki-title').textContent = 'tags';
-  $('wiki-meta').textContent = `${sorted.length} tags`;
-  $('wiki-body').innerHTML = sorted.length ? `<ul>${items}</ul>` : '<p>no tags yet.</p>';
-  document.title = 'tags · wiki';
-  setStatus(`${sorted.length} tags`);
+  $('wiki-title').textContent = 'categories';
+  $('wiki-meta').textContent = `${sorted.length} categories`;
+  $('wiki-body').innerHTML = sorted.length ? `<ul>${items}</ul>` : '<p>no categories yet.</p>';
+  document.title = 'categories · wiki';
+  setStatus(`${sorted.length} categories`);
 }
 
 function excerptFor(body, query) {
@@ -221,12 +222,16 @@ function renderSearch(rawQuery) {
   setStatus(`${hits.length} matches`);
 }
 
+const ROUTES = {
+  _all: () => renderAllPages(),
+  _categories: () => renderCategories('')
+};
+
 function showTarget(target) {
   state.current = target;
   setNavSelected(target);
-  if (target === '_all') renderAllPages();
-  else if (target === '_tags') renderTags('');
-  else if (target.startsWith('_tags:')) renderTags(target.slice(6));
+  if (ROUTES[target]) ROUTES[target]();
+  else if (target.startsWith('_categories:')) renderCategories(target.slice(12));
   else if (target.startsWith('_search:')) renderSearch(target.slice(8));
   else renderPage(target);
 }
@@ -271,7 +276,7 @@ document.addEventListener('click', e => {
 document.addEventListener('DOMContentLoaded', () => {
   $('nav-main').addEventListener('click', e => { e.preventDefault(); navigate('main-page'); });
   $('nav-all').addEventListener('click', e => { e.preventDefault(); navigate('_all'); });
-  $('nav-tags').addEventListener('click', e => { e.preventDefault(); navigate('_tags'); });
+  $('nav-categories').addEventListener('click', e => { e.preventDefault(); navigate('_categories'); });
   $('nav-random').addEventListener('click', openRandom);
   $('wiki-search-form').addEventListener('submit', e => {
     e.preventDefault();

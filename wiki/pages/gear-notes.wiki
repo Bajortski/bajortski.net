@@ -1,0 +1,20 @@
+{{DISPLAYTITLE:gear notes}}
+<!-- updated: 2026-12-03 -->
+
+{{Infobox hardware
+| name = daily driver
+| laptop = 2024 MacBook Air M3 (16 GB / 512 GB)
+| shell = nushell inside Ghostty
+| editor = Neovide
+}}
+
+notes supplementing the gear list on [[main-page]] and the homepage.
+
+== keyboards ==
+* '''lily58 mx smt''' — mmd cream linears, cerakey a/j keycaps, tpu 3d-printed case.
+* '''wooting 60he''' — tofu60 redux (e-white) case, cheap amazon xda keycaps.
+
+== shell ==
+interactive shell is <code>nushell</code> inside ghostty; login shell stays <code>/bin/zsh</code>.
+
+[[Category:Hardware]]

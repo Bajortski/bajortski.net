@@ -114,6 +114,49 @@ a.wiki-missing:visited {
 }
 .wiki-tags > * { margin: 0; }
 
+.wiki-infobox {
+  margin-bottom: var(--line-height);
+}
+.wiki-infobox th {
+  width: 18ch;
+  background: var(--background-color-alt);
+  text-transform: lowercase;
+}
+.wiki-infobox thead th {
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.wikitable caption {
+  font-weight: var(--font-weight-bold);
+  text-align: left;
+  margin-bottom: calc(var(--line-height) / 2);
+}
+
+.wikitable th {
+  background: var(--background-color-alt);
+}
+
+#wiki-body dl {
+  margin: 0 0 var(--line-height);
+}
+#wiki-body dt {
+  font-weight: var(--font-weight-bold);
+}
+#wiki-body dd {
+  margin: 0 0 0 2ch;
+}
+
+.wiki-refs {
+  margin-top: calc(var(--line-height) * 2);
+  border-top: var(--border-thickness) solid var(--text-color);
+  padding-top: var(--line-height);
+  font-size: 0.875rem;
+}
+.wiki-refs h2 {
+  margin-top: 0;
+}
+
 .status {
   font-weight: 200;
   color: var(--text-color-alt);

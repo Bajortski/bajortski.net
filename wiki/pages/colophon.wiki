@@ -1,0 +1,19 @@
+{{DISPLAYTITLE:colophon}}
+<!-- updated: 2026-12-03 -->
+
+this wiki is static mediawiki wikitext rendered client-side on [https://bajortski.net/ bajortski.net], deployed straight through github and cloudflare pages.
+
+== adding pages ==
+# create a <code>.wiki</code> file in <code>wiki/pages/</code>.
+# use standard wikitext headings (<code><nowiki>== heading ==</nowiki></code>), <code><nowiki>[[wikilinks]]</nowiki></code>, <code><nowiki>[[Category:...]]</nowiki></code>, wikitables, and <code><nowiki><ref></nowiki></code> tags.
+# run <code>node wiki/build-index.mjs</code> to refresh <code>wiki/index.json</code>.
+# commit and push.
+
+== shortcuts ==
+; <code>/</code> : focus search
+; <code>a</code> : all pages
+; <code>r</code> : random page
+; <code>m</code> : [[main-page|main page]]
+; <code>t</code> : toggle light / dark theme
+
+[[Category:Meta]]

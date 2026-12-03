@@ -6,7 +6,7 @@ const pagesDir = path.resolve(import.meta.dirname, 'pages');
 const outFile = path.resolve(import.meta.dirname, 'index.json');
 
 const files = fs.readdirSync(pagesDir)
-  .filter(name => name.endsWith('.md'))
+  .filter(name => /\.(wiki|wikitext)$/i.test(name))
   .sort((a, b) => a.localeCompare(b));
 
 fs.writeFileSync(outFile, JSON.stringify(files, null, 2) + '\n');
