@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="author" content="Toast Bajortski">
+  <title>songs</title>
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Paint the correct background before the stylesheet arrives, otherwise the
+    // browser's default white canvas flashes on dark palettes. script.js removes
+    // this once the real CSS is active.
+    try {
+      const custom = JSON.parse(localStorage.getItem('customColors') || 'null');
+      let bg = custom && (custom.background || custom.secondary);
+      if (!bg) {
+        const theme = localStorage.getItem('theme');
+        const dark = theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        bg = dark ? '#000' : '#fff';
+      }
+      document.documentElement.style.backgroundColor = bg;
+    } catch (e) { /* storage unavailable: accept the default canvas */ }
+  </script>
+  <link rel="stylesheet" href="stylesheet.css"/>
+  <link rel="icon" type="image/x-icon" href="images/muppet-header.svg"/>
+  <script src="script.js"></script>
+  <style>
+    body {
+      max-width: none;
+    }
+    body > * {
+      margin-top: 0;
+    }
+    .songs > * {
+      display: block;
+      font-weight: 200;
+    }
+  </style>
+</head>
+<body>
+  <div class="songs">
+    <span class="inline-links">01. Sunrise</span>
+    <span class="inline-links">02. Winter Morning</span>
+    <span class="inline-links">03. Summer Rain</span>
+    <span class="inline-links">04. Amazon Queen</span>
+    <span class="inline-links">05. Waterfall</span>
+    <span class="inline-links">06. Blossom Time</span>
+    <span class="inline-links">08. Dolphin Play</span>
+    <span class="inline-links">09. Twilight</span>
+    <a href="https://soundcloud.com/impossiblequiz/four" class="inline-links">① - chris</a>
+    <a href="https://soundcloud.com/endergirl002/191-a-minecraft-movie-special" class="inline-links">1.9.0 - a minecraft movie special - endergirl002</a>
+    <a href="https://soundcloud.com/magicmayne/1-satellite-from-days-of-old" class="inline-links">1.Satellite From Days Of Old, Lead Me To Your Access Code - BLKSMIITH</a>
+    <span class="inline-links">10. Underwater Sun</span>
+    <a href="https://soundcloud.com/kokomisavestheworld/10s18s" class="inline-links">10s18s - &lt;* ))&gt;&lt;&lt;</a>
+    <span class="inline-links">11:59 - FlowerBoyDeMii, LuvExpired &amp; maeyuuki</span>
+    <span class="inline-links">12. Voyage</span>
+    <a href="https://soundcloud.com/lookatcurren/1232k" class="inline-links">123 - .｡*ﾟ+.*.</a>
+    <a href="https://soundcloud.com/unfamiliartunes/123-the-longest-dream-feat" class="inline-links">123 (the longest dream) [feat. zombAe] - (un)familiar., STOMACH BOOK, death do us apart</a>
+    <a href="https://soundcloud.com/c0ncernn/1235a" class="inline-links">1235 - leroy</a>
+    <span class="inline-links">13. Chronologica</span>
+    <span class="inline-links">144Midnights - awerewa</span>
+    <span class="inline-links">15 Step - Radiohead</span>
+    <a href="https://soundcloud.com/chokobread/150a" class="inline-links">150$ - CHOKOBREAD</a>
+    <span class="inline-links">165cc - Zhnoi</span>
+    <span class="inline-links">17 BLACK - Flinke Herrie &amp; PLUS+</span>
+    <span class="inline-links">1:15 - 8485</span>
+    <a href="https://soundcloud.com/pincode8485/115-fromtheheart" class="inline-links">1:15 〔fromtheheart〕 - 8485</a>
+    <a href="https://soundcloud.com/steejen/2008a" class="inline-links">2008 - steej</a>
+    <a href="https://soundcloud.com/c0ncernn/8002b" class="inline-links">2008 - leroy</a>
+    <a href="https://soundcloud.com/dvviiine/fuck" class="inline-links">2^SWEET_4(YOUUU!!!!)_[187] - tiffi</a>
+    <a href="https://soundcloud.com/sxr4/2heart2" class="inline-links">ﾟ.+. ⭐ 。💞2HEART2💞 ｡⭐ .+.ﾟ - SXR4</a>
+    <a href="https://soundcloud.com/c0ncernn/2on" class="inline-links">2on - leroy</a>
+    <a href="https://soundcloud.com/lagoyo/300a1" class="inline-links">300 - lagoyo</a>
+    <a href="https://soundcloud.com/rorynearly20s/3333333a" class="inline-links">3333333 - Rory in early 20s</a>
+    <span class="inline-links">36 866 566 - Rory in early 20s &amp; SilenceAfter8BillionScreams</span>
+    <span class="inline-links">38 Degrees (In F****n&#x27;) [2022 Update] - Sbassbear</span>
+    <a href="https://soundcloud.com/ayesore/3am-cubensis" class="inline-links">3AM CUBENSIS - ayesore</a>
+    <a href="https://soundcloud.com/mg-mp333/3mp7y-f4c3" class="inline-links">3MP7Y F4C3$ - MP3.ARCHIVED</a>
+    <span class="inline-links">3X5 - John Mayer</span>
+    <a href="https://soundcloud.com/milkypossum/1009b1a6-9323-4545-95db-3f227d38e0f5" class="inline-links">404 - milkypossum</a>
+    <a href="https://soundcloud.com/shynism/48-brayam-x-su" class="inline-links">48 @dynism @kobarenji (brayam x su) - shynism</a>
+    <span class="inline-links">666% - YAYAYI</span>
+    <span class="inline-links">757 - 100 gecs</span>
+    <a href="https://soundcloud.com/nanashi-ame/eightslashfour" class="inline-links">8/4 - 74a</a>
+    <span class="inline-links">83 - John Mayer</span>
+    <span class="inline-links">8818 - ilyhiryu</span>
+    <span class="inline-links">953 - black midi</span>
+    <span class="inline-links">999 release - Gutterpink</span>
+    <a href="https://soundcloud.com/tancla_lmao/a-few-bars-of-djeb-never-again" class="inline-links">(a few bars of) djeb - never again - Tancla, adpa</a>
+    <span class="inline-links">A Good Time Man Like Me Ain&#x27;t Got No Business (Singin&#x27; the Blues) - Jim Croce</span>
+    <a href="https://soundcloud.com/nyancatmeow/sekko" class="inline-links">A PURRFECT WAY OUT! 〃★ 250X ★ - cat</a>
+    <a href="https://soundcloud.com/satan-lilith-chain/a1-reaper" class="inline-links">a1 reaper - satan &amp; lilith chain</a>
+    <span class="inline-links">Abgefuckt aber scheiß druff - C.Z-KiND</span>
+    <a href="https://soundcloud.com/lookatcurren/accelerate" class="inline-links">Accelerate - .｡*ﾟ+.*.</a>
+    <a href="https://soundcloud.com/natsucore255/accelerate-natsu-flip-1" class="inline-links">Accelerate(Natsu flip) - .｡*ﾟ+.*.Curren｡+..｡*ﾟ+</a>
+    <span class="inline-links">Acceptance (Invention II in C minor) - datassette</span>
+    <span class="inline-links">Acrid Avid Jam Shred (1994) - Aphex Twin</span>
+    <a href="https://soundcloud.com/echofaustmaus/adaptive-music-test" class="inline-links">Adaptive Music Test - Echo Faust</a>
+    <a href="https://soundcloud.com/sxxodgj/adhd-mambo" class="inline-links">ADHD MAMBO - sxxodgj</a>
+    <a href="https://soundcloud.com/guitarherobocchi/ep10" class="inline-links">after dark - guitarhero</a>
+    <a href="https://soundcloud.com/orangekn1ght/afterpridemonth" class="inline-links">after pride month - ignite</a>
+    <span class="inline-links">Ain&#x27;t That a Kick In the Head - Dean Martin</span>
+    <span class="inline-links">Alberto Balsalm (1994) - Aphex Twin</span>
+    <a href="https://soundcloud.com/talk3/talking" class="inline-links">all my friends: me, myself, and i - three</a>
+    <span class="inline-links">Alte Kaffeerösterei Setcut - Hardtekk Channel &amp; FRIICZZ</span>
+    <a href="https://soundcloud.com/mindvacy/always-in-one-place" class="inline-links">always in one place - mindvacy</a>
+    <span class="inline-links">am i overreacting - hkmori</span>
+    <a href="https://soundcloud.com/leppycolon3/amp" class="inline-links">amp - leppy:3</a>
+    <span class="inline-links">An Unrecognized Feeling - Bloody Mercury</span>
+    <span class="inline-links">anarchy!!!! - STOMACH BOOK</span>
+    <span class="inline-links">Anata Shi T0 - Rory in early 20s</span>
+    <span class="inline-links">Ancient Ruins - Kikiyama</span>
+    <span class="inline-links">Anemoia - Oliver Buckland</span>
+    <a href="https://soundcloud.com/asukaplus/angel-attack" class="inline-links">angel attack - selah</a>
+    <span class="inline-links">Angry - Mars Argo</span>
+    <span class="inline-links">Annual Hair Wash - Goreshit</span>
+    <span class="inline-links">Another day of this horror</span>
+    <span class="inline-links">Another Kind of Green (Live at the House of Blues, Chicago, IL, 09/22/05) - John Mayer Trio</span>
+    <a href="https://soundcloud.com/tdstr/another-station" class="inline-links">another station - tdstr</a>
+    <span class="inline-links">Antarctic Riddim - Superior Cornrows</span>
+    <span class="inline-links">ANTINEWGEN BOOTLEG - STAKILLAZ &amp; dmitry.rx</span>
+    <span class="inline-links">Anyone Remember Musically - tictacto</span>
+    <span class="inline-links">Apologies To Denver - Dan Harmon</span>
+    <a href="https://soundcloud.com/mg-mp333/apt777mp3" class="inline-links">APT.777.MP3 - MP3.ARCHIVED</a>
+    <span class="inline-links">Arcane Incantation - Keisuke Ito</span>
+    <span class="inline-links">Archangel - Burial</span>
+    <span class="inline-links">Are You Mad - webcage</span>
+    <span class="inline-links">Arin&#x27;s A*****e Bleeds - Sbassbear</span>
+    <span class="inline-links">Arin&#x27;s A*****e Burns (Remastered) - Sbassbear</span>
+    <span class="inline-links">Around the World - Daft Punk</span>
+    <a href="https://soundcloud.com/j896/arv" class="inline-links">Arrival - junoes</a>
+    <a href="https://soundcloud.com/djebrayass/as-cold-as-can-be" class="inline-links">as cold as can be - djeb</a>
+    <a href="https://soundcloud.com/z1h2/as-the-moon-crumbles-into-pieces-1" class="inline-links">as the moon crumbles into pieces - w3bxp3rience</a>
+    <span class="inline-links">Ascension - BUNGEX!</span>
+    <span class="inline-links">Assumptions - Sam Gellaitry</span>
+    <a href="https://soundcloud.com/femtanyl/attacking-vertical" class="inline-links">ATTACKING VERTICAL - femtanyl</a>
+    <a href="https://soundcloud.com/building-brik/ac-tequila-brik" class="inline-links">[AUDIO COMBAT] ac tequila brik - BRIK&#x27;S DUMPSTER</a>
+    <span class="inline-links">Auld Lanxiety - Five Iron Frenzy</span>
+    <a href="https://soundcloud.com/furtrash/autism-be-damned" class="inline-links">AUTISM BE DAMNED! - fur:trash</a>
+    <span class="inline-links">auto - awerewa</span>
+    <span class="inline-links">Avoid - Geehee &amp; Tunnel Factory</span>
+    <a href="https://soundcloud.com/c0ncernn/pizza-song" class="inline-links">awesome ends with ME and ugly starts with U - leroy</a>
+    <span class="inline-links">Ayanami II - Glitchtrode</span>
+    <span class="inline-links">B.O.S.S - Kikiyama</span>
+    <span class="inline-links">BACK TO LIFE - illuszion &amp; Cyber Gunz</span>
+    <span class="inline-links">Bad, Bad Leroy Brown - Jim Croce</span>
+    <span class="inline-links">BAMBI - STOMACH BOOK</span>
+    <span class="inline-links">Bang Bang Bang (feat. BBpanzu) [lil yappa/minus b remix]</span>
+    <span class="inline-links">Barbecue - Igorrr &amp; Ruby My Dear</span>
+    <span class="inline-links">bass slvt - Zhnoi</span>
+    <span class="inline-links">Bassgestört - C.Z-KiND</span>
+    <span class="inline-links">bdsmhentai - blednost.</span>
+    <a href="https://soundcloud.com/tori_wag/be-my-friend-hitori-wag-edit" class="inline-links">Be My Friend (Hitori Wag 暴れedit) - 隣人部</a>
+    <a href="https://soundcloud.com/beansclub/beantrance2" class="inline-links">beantrance2 - beansclub</a>
+    <span class="inline-links">beautiful death - timesgone &amp; Sxnctuary</span>
+    <span class="inline-links">Beautiful Morning - Masafumi Takada</span>
+    <a href="https://soundcloud.com/milkypossum/beautiful-princess-disorder" class="inline-links">Beautiful Princess Disorder - milkypossum</a>
+    <span class="inline-links">Beauty Is Empty - Mars Argo</span>
+    <span class="inline-links">Bed H3ad - Emray</span>
+    <a href="https://soundcloud.com/ricora/beepbit-futures-vs-frums" class="inline-links">beepbit ⁂ futures【 ああああ vs Frums 】</a>
+    <span class="inline-links">Belief - John Mayer</span>
+    <a href="https://soundcloud.com/rojaoo/bet-u-didnt-notice-yet" class="inline-links">bet u didn&#x27;t notice yet - rogiz ✧</a>
+    <a href="https://soundcloud.com/mykoll-934622826/between-moments" class="inline-links">Between Moments - Mykoll</a>
+    <span class="inline-links">Beyond My Own Control - FARZÆD</span>
+    <a href="https://soundcloud.com/furtrash/binaural-beats-for-the-mentally-ill" class="inline-links">binaural beats for the mentally ill [w/ niku, jacc7b9b13, freshtildesu &amp; carlitos] - fur:trash</a>
+    <a href="https://soundcloud.com/xkvzxrv/bit" class="inline-links">Bit by Bit (xkvflip) - ikuzero</a>
+    <span class="inline-links">BITEMARKS (TRUE VERSION) - BUNGEX!</span>
+    <span class="inline-links">Bl!Nk - Frost Children</span>
+    <span class="inline-links">Black Caeser/Red Sonja - The Ladies</span>
+    <span class="inline-links">Blank:^)_*000*Fairy - YOHEI_نقره خدا</span>
+    <span class="inline-links">Bleith - thatcherblackwood</span>
+    <span class="inline-links">Blood X - $aGEISKAMI</span>
+    <span class="inline-links">Blowing My F*****g Head Off With a M80 - slippymudman</span>
+    <a href="https://soundcloud.com/discchannel/reup" class="inline-links">Blurred image (back it up) - Disc Channel</a>
+    <span class="inline-links">Bmbmbm - black midi</span>
+    <a href="https://soundcloud.com/guitarherobocchi/ep8" class="inline-links">bocchi the rock! - guitarhero</a>
+    <a href="https://soundcloud.com/katagiri/still-red" class="inline-links">【BOF:TT】あかず ft. 可不 - katagiri</a>
+    <span class="inline-links">BONErr - gingus</span>
+    <span class="inline-links">Bootleg_Mov - ilyhiryu</span>
+    <a href="https://soundcloud.com/c0ncernn/boyletmeknow" class="inline-links">#BOYLETMEKNOW - leroy</a>
+    <a href="https://soundcloud.com/crafter2011/nine" class="inline-links">bozo? bozo! - crafter2011</a>
+    <span class="inline-links">Bramblefoot (feat. o96o) - qaydrin</span>
+    <span class="inline-links">Break - Verzetsstrijder</span>
+    <span class="inline-links">BREAK IT DOWN - Zhnoi</span>
+    <span class="inline-links">BREAK ME DOWN - PLUS+</span>
+    <span class="inline-links">Break Up - STOMACH BOOK</span>
+    <span class="inline-links">Breakcore Mix To Svck Myself Off To (part 132) - slippymudman</span>
+    <span class="inline-links">Breakcore to Get My Senpai to Notice Me - Acidgvrl</span>
+    <span class="inline-links">Breaking Point - Mayo.</span>
+    <span class="inline-links">Breed - Nirvana</span>
+    <span class="inline-links">broken tape - Sorry about my face</span>
+    <span class="inline-links">BTTR+TGTR - vai5000 &amp; thayerperiod</span>
+    <span class="inline-links">BUILD A BITCH DARIAFEST MIX (feat. Kaydence May) - marshall4</span>
+    <span class="inline-links">Bulletproof - Family Force 5</span>
+    <span class="inline-links">Bulletproof - La Roux</span>
+    <span class="inline-links">Bullfight for an Empty Ring - Five Iron Frenzy</span>
+    <a href="https://soundcloud.com/macroblank/burn-me-alive-4" class="inline-links">burn me alive - Macroblank</a>
+    <a href="https://soundcloud.com/ayeduz/go" class="inline-links">butterfly remix / go! - ayeduz, nova</a>
+    <span class="inline-links">C**k/ver10 - Aphex Twin</span>
+    <span class="inline-links">Calcium - MIMIDEATH</span>
+    <span class="inline-links">California Dreamin&#x27; - The Mamas &amp; The Papas</span>
+    <a href="https://soundcloud.com/metac0re/metad4t4" class="inline-links">...can u feel that?! (ft. metad4t4) - metacore</a>
+    <span class="inline-links">Can You Feel It - Family Force 5</span>
+    <a href="https://soundcloud.com/hatsuboshi32048988/sakicore001" class="inline-links">𝙲𝚊𝚗&#x27;𝚝 𝚋𝚛𝚎𝚊𝚝𝚑𝚎 𝚊𝚗𝚢𝚖𝚘𝚛𝚎! - ı̣ɯɐuɐɥ ı̣ʞɐS</a>
+    <a href="https://soundcloud.com/kasumin123/canciones-que-pueden-existir" class="inline-links">Canciones que pueden existir - kasumi</a>
+    <span class="inline-links">Candy Punk - Coakira</span>
+    <span class="inline-links">Careful Man - Jim Croce</span>
+    <a href="https://soundcloud.com/marshall4/grace" class="inline-links">CARNATION__fullvox - marshall4</a>
+    <span class="inline-links">CARNATION__fullvox.wav - marshall4</span>
+    <a href="https://soundcloud.com/emraybc/carotenoid" class="inline-links">Carotenoid - Emray</a>
+    <span class="inline-links">casino143 - IVOXYGEN</span>
+    <span class="inline-links">Casket Kids - STOMACH BOOK</span>
+    <span class="inline-links">&#x27;Cause I&#x27;m a Man - Tame Impala</span>
+    <a href="https://soundcloud.com/sidescheme/centrifuge-dub" class="inline-links">centrifuge dub - sidescheme</a>
+    <span class="inline-links">Charlie 2 (The Money Grab) - That Handsome Devil</span>
+    <span class="inline-links">Charlie&#x27;s Inferno - That Handsome Devil</span>
+    <a href="https://soundcloud.com/c0ncernn/chase-this-feeling" class="inline-links">CHASE THIS FEELING - leroy</a>
+    <span class="inline-links">♛ #cherryCrush ✮°。⋆ - lexycat</span>
+    <a href="https://soundcloud.com/metac0re/twink" class="inline-links">chronically online twink boyfriend - metacore</a>
+    <span class="inline-links">Church of Hal - DJ TECHNORCH</span>
+    <span class="inline-links">City - NBSPLV</span>
+    <span class="inline-links">City Love - John Mayer</span>
+    <span class="inline-links">Clarity - John Mayer</span>
+    <span class="inline-links">clones - Unfamiliar &amp; samlrc</span>
+    <a href="https://soundcloud.com/syzymusic2/cola-splash-curry-drinker-syzy-version-150bpm-2" class="inline-links">Cola Splash - Curry Drinker (Syzy Version) 150BPM - https://starshapedexitwounds.tumblr.com/</a>
+    <span class="inline-links">Come As You Are - Nirvana</span>
+    <a href="https://soundcloud.com/user-623378505/come-back-xxxlolxxx" class="inline-links">Come back xxxlolxxx - ちばりよ</a>
+    <span class="inline-links">Come to Me - Akira Complex &amp; PSYQUI</span>
+    <span class="inline-links">Coming Home - Leon Bridges</span>
+    <span class="inline-links">compensate - Zhnoi</span>
+    <a href="https://soundcloud.com/vrif250/g-11" class="inline-links">compensatingggggg - vrif</a>
+    <span class="inline-links">Cool Patrol - Ninja Sex Party</span>
+    <span class="inline-links">Copycats - Danny Brown &amp; underscores</span>
+    <a href="https://soundcloud.com/c0ncernn/strike-my-fucking-nuts" class="inline-links">copyright strike my fucking nuts - leroy</a>
+    <span class="inline-links">Cornman Riddim - Superior Cornrows</span>
+    <span class="inline-links">Cosmic - D1</span>
+    <span class="inline-links">Cowboys and Angels - George Michael</span>
+    <a href="https://soundcloud.com/tesichan/081a03ff-cdaf-4e72-957d-a6d25d886fb2" class="inline-links">CPU - ATA KURURU</a>
+    <span class="inline-links">CPU - BlocBoy JB feat. SleazyWorld Go</span>
+    <a href="https://soundcloud.com/spring-on-the-avenue/cafter2011-mending-elytra" class="inline-links">crafter2011 - mending elytra</a>
+    <a href="https://soundcloud.com/itscreepp/creep-p-weve-been-waiting" class="inline-links">Creep-P - We&#x27;ve Been Waiting (intro)</a>
+    <a href="https://soundcloud.com/dlrknsss/cried-enough-for-you" class="inline-links">Cried Enough for You - DΛRKNΣSS</a>
+    <a href="https://soundcloud.com/adelforce/crime-scene" class="inline-links">Crime Scene - Bisweed</a>
+    <a href="https://soundcloud.com/c0ncernn/crowdkilling-101" class="inline-links">CROWDKILLING 101 - leroy</a>
+    <span class="inline-links">Cruel Earth Mother - Kaizo Slumber</span>
+    <a href="https://soundcloud.com/marshall4/crush" class="inline-links">#CRYINGOFFMYCRUSH__ - marshall4</a>
+    <span class="inline-links">Cube - Zuubi</span>
+    <a href="https://soundcloud.com/nearocker/s2e4" class="inline-links">damn.. ᵍᵉⁿᵘⁱⁿᵉˡʸ so hooked - nearocker</a>
+    <span class="inline-links">Dance or Die - Family Force 5</span>
+    <span class="inline-links">Dancing with your eyes closed - Jane Remover</span>
+    <span class="inline-links">Dangerous Liaisons - black midi</span>
+    <a href="https://soundcloud.com/bortskireal/sets/dariacore-and-other-favorites" class="inline-links">Dariacore and other favorites - Bajortski</a>
+    <a href="https://soundcloud.com/syzymusic2/dariacore-for-my-friend-weed-because-it-is-his-22nd-birthday" class="inline-links">DARIACORE FOR MY FRIEND WEED, BECAUSE IT IS HIS 22ND BIRTHDAY - https://starshapedexitwounds.tumblr.com/</a>
+    <a href="https://soundcloud.com/c0ncernn/s3-e12" class="inline-links">Dariacore Song Tutorial - leroy</a>
+    <span class="inline-links">Dark Choir - Tekknosucht &amp; Vintekk</span>
+    <span class="inline-links">Dark Hyrule Castle - Mitsuhiko Takano</span>
+    <a href="https://soundcloud.com/moeshop/daydream-1" class="inline-links">DAYDREAM - moe shop</a>
+    <a href="https://soundcloud.com/frxgxd/daydreaming-about-dying" class="inline-links">daydreaming about dying - frxgxd</a>
+    <span class="inline-links">dc220 - DJ UNIVXRSEL</span>
+    <span class="inline-links">DEADLY VOICES - NØVAR</span>
+    <a href="https://soundcloud.com/leftfourdead/deathwish" class="inline-links">deathwish - virgil</a>
+    <span class="inline-links">Deathwish - Amber Van Day</span>
+    <a href="https://soundcloud.com/gay-jazz/delinquent-my-destiny" class="inline-links">Delinquent - My Destiny (frost Remix) - GAY JAZZ</a>
+    <span class="inline-links">Der Song knallt ja richtig rein - Cracky Koksberg</span>
+    <span class="inline-links">Design : I - Sweet Trip</span>
+    <span class="inline-links">Determinism - Krause</span>
+    <span class="inline-links">DEVIL NOBODY - STOMACH BOOK &amp; zombAe</span>
+    <a href="https://soundcloud.com/leppycolon3/diabarha-uranoid-remix" class="inline-links">DIABARHA - URANOID (REMIX) - leppy:3</a>
+    <a href="https://soundcloud.com/oeiauw/my-heart-was-broken" class="inline-links">&amp;die - oeiauw</a>
+    <a href="https://soundcloud.com/c0ncernn/die-in-my-dream-1" class="inline-links">die in my dream - leroy</a>
+    <span class="inline-links">Die Your Daughter - Susannah Joffe</span>
+    <span class="inline-links">Digital Love - Daft Punk</span>
+    <a href="https://soundcloud.com/c0ncernn/dilf-repellent" class="inline-links">DILF repellent - leroy</a>
+    <span class="inline-links">Disorder, Disbelief - kiyosumi</span>
+    <span class="inline-links">DISTXPIA - SCAPEGHXST</span>
+    <span class="inline-links">DJ BOILED ONE: LAYER -300 - jorj4423</span>
+    <a href="https://soundcloud.com/asianjun/endoferasjun1remix" class="inline-links">djeb - end of eras [Jun1 Breakcore Remix]</a>
+    <a href="https://soundcloud.com/sowoloon/silver-crown" class="inline-links">djeb - silver crown (sowo flip)</a>
+    <span class="inline-links">Do You Play a Family Game? - Kikiyama</span>
+    <span class="inline-links">Do You Remember (We&#x27;ve Been Through This Before)</span>
+    <a href="https://soundcloud.com/samebeam/do-you-understand-how-i-feel" class="inline-links">do you understand how i feel? - samebeam</a>
+    <span class="inline-links">Doku - Hakushi Hasegawa</span>
+    <a href="https://soundcloud.com/dokxid/i-slept-in-again" class="inline-links">dokxid &amp; yem - i slept in again</a>
+    <span class="inline-links">Dolia - OMFO</span>
+    <span class="inline-links">Don&#x27;t Be - Datfootdive</span>
+    <span class="inline-links">Don&#x27;t Stop - Geehee</span>
+    <a href="https://soundcloud.com/zubeki0/dont-talk-anymore" class="inline-links">don&#x27;t talk anymore w/deadbeak - zubeki0</a>
+    <span class="inline-links">don&#x27;t worry - Datfootdive &amp; savethejoy</span>
+    <a href="https://soundcloud.com/steejen/dont-say-i-can-sample-that-for-24-hours-challenge" class="inline-links">dont say &quot;i can sample that&quot; for 24 hours challenge - steej</a>
+    <span class="inline-links">Dont Say &quot;I Can Sample That&quot; For 24 Hours Challenge - gingus</span>
+    <a href="https://soundcloud.com/w1red/dont-talk-shit-feat-elwood" class="inline-links">dont talk shit (feat elwood) - w1red</a>
+    <a href="https://soundcloud.com/trndytrndy/dosido-w-aria-veil-flood-jhl-siobhan-kramer" class="inline-links">DOSIDO w/ ARIA VEIL, Flood, jhl, Virginia Kramer - trndytrndy</a>
+    <span class="inline-links">Dream On - Aerosmith</span>
+    <span class="inline-links">Drimba &#x27;n&#x27; Bass - OMFO</span>
+    <a href="https://soundcloud.com/gladdepaling/drop-de-bas" class="inline-links">drop de bas - gladde paling</a>
+    <span class="inline-links">Drowning Love // Kou wo OiKakete - Chasing Kou (Piano Cover) - emptiness</span>
+    <span class="inline-links">DRUG - r u s s e l b u c k</span>
+    <a href="https://soundcloud.com/oeiauw/d-runk" class="inline-links">drunk - oeiauw</a>
+    <span class="inline-links">Dub Speech - Quasar</span>
+    <a href="https://soundcloud.com/5w7kugda03p0/dub-speech-quasar-1" class="inline-links">Dub Speech - Quasar - Kristina</a>
+    <span class="inline-links">Dumbest Girl Alive - 100 gecs</span>
+    <a href="https://soundcloud.com/c0ncernn/stop-being-gay" class="inline-links">...during pride month? - leroy</a>
+    <a href="https://soundcloud.com/steejen/durst-day" class="inline-links">DURST DAY - steej</a>
+    <span class="inline-links">Dusky Green and Bright Red - Kikiyama</span>
+    <a href="https://soundcloud.com/marshall4/dontworrybb" class="inline-links">dwbb_sweat_mix_16_.wav - marshall4</a>
+    <a href="https://soundcloud.com/c0ncernn/dyed-my-hair-back" class="inline-links">dyed my hair black - leroy</a>
+    <span class="inline-links">Dysphoria - Bloody Mercury</span>
+    <span class="inline-links">dysphoria - DJ Kuroneko</span>
+    <a href="https://soundcloud.com/binej-yeah43/e34b45f5-19e6-405c-9849-0fce6a514096" class="inline-links">e34b45f5 19e6 405c 9849 0fce6a514096 - binej yeah</a>
+    <span class="inline-links">Earthquake - Family Force 5</span>
+    <span class="inline-links">Eat Men Eat - black midi</span>
+    <span class="inline-links">Eat You Up - r u s s e l b u c k</span>
+    <a href="https://soundcloud.com/divetotheheart/eddcore-1" class="inline-links">eddcore - ང།སཇ ཎ༳ ཎལཇ ལཇཅཁ༒</a>
+    <a href="https://soundcloud.com/klypht/edwind-lofi-riddim-flip-jajaja" class="inline-links">edwind - Lofi riddim (flip) - klypht.</a>
+    <a href="https://soundcloud.com/hykarvs/eemfumue" class="inline-links">EEMFUMUE - HYKARVS</a>
+    <span class="inline-links">Elephant - Tame Impala</span>
+    <a href="https://soundcloud.com/spring-on-the-avenue/elwood-no-worries" class="inline-links">elwood - no worries</a>
+    <span class="inline-links">Emergency - CheapeX</span>
+    <span class="inline-links">Emo Rap - Dan Harmon</span>
+    <span class="inline-links">emo.chatroom - blednost.</span>
+    <span class="inline-links">Empathy On A Stick - The Ladies</span>
+    <span class="inline-links">Empower - Osoku</span>
+    <a href="https://soundcloud.com/uooaa/ep7-azul-bug" class="inline-links">ep7：Magia Azul MAKENAIDE!!! - ウおおああ</a>
+    <a href="https://soundcloud.com/pravumaudio/six" class="inline-links">EPSILON LOVE - PRAVUM</a>
+    <span class="inline-links">Eternal Dungeon - Omori</span>
+    <span class="inline-links">Eternal Fight - Geehee</span>
+    <a href="https://soundcloud.com/xaevtheworld/eol" class="inline-links">evangeline - end-of-life (xaev remix) - sharpenedswords.com</a>
+    <a href="https://soundcloud.com/s_g4ne/0222-d" class="inline-links">even the smallest hands can strum a melody that shines brighter than lightning - g4ne</a>
+    <span class="inline-links">Eventually - Tame Impala</span>
+    <span class="inline-links">Every Day - bo en</span>
+    <span class="inline-links">Every Living Breathing Moment - Grant Steller</span>
+    <span class="inline-links">Everything In Its Right Place - Radiohead</span>
+    <span class="inline-links">evol - velours</span>
+    <span class="inline-links">Exclusive Gore Vid (Hd 470P Real) - slippymudman</span>
+    <span class="inline-links">Exit Music (For a Film) - Radiohead</span>
+    <span class="inline-links">Exitium - Laur</span>
+    <span class="inline-links">Expectation - Tame Impala</span>
+    <a href="https://soundcloud.com/fltnesss/f20-fitgirl-m4tt-rmxrmx" class="inline-links">F20 / F(ITGIRL) - FITNESSS, M4TT</a>
+    <a href="https://soundcloud.com/syzymusic2/fake-ass-bitches" class="inline-links">fake ass bitches - https://starshapedexitwounds.tumblr.com/</a>
+    <span class="inline-links">fake ass bitches - ₂</span>
+    <a href="https://soundcloud.com/crafter2011/three" class="inline-links">fall damage - crafter2011</a>
+    <span class="inline-links">Fall Out - Mount Kimbie</span>
+    <span class="inline-links">Fallen Symphony - Ludicin</span>
+    <span class="inline-links">Fauxminism - Cheap Perfume</span>
+    <a href="https://soundcloud.com/dokxid/alone" class="inline-links">feeling alone - dokxid</a>
+    <a href="https://soundcloud.com/lookatcurren/fell-in-love-with-you" class="inline-links">Fell in love with you - .｡*ﾟ+.*.</a>
+    <a href="https://soundcloud.com/kur0myx/femboy-music" class="inline-links">femboy music - kur0myx</a>
+    <span class="inline-links">Ferrari - Alice Gas</span>
+    <span class="inline-links">Fever - Family Force 5</span>
+    <span class="inline-links">Fever - TEMPERIALS &amp; FLIXE</span>
+    <span class="inline-links">fever. (single version) - blednost.</span>
+    <span class="inline-links">Finders Keepers - Riproducer</span>
+    <span class="inline-links">First Strike - Vintekk &amp; Geehee</span>
+    <a href="https://soundcloud.com/luckycat-n-sound/first-time-intro-ft-hogbrainrot" class="inline-links">First Time? (Intro) ft. hogbrainrot - luckycat</a>
+    <span class="inline-links">flash - 2hollis</span>
+    <span class="inline-links">Fleeting Frozen Heart - Starlit</span>
+    <span class="inline-links">Flowers - UNSYN &amp; Sitte</span>
+    <span class="inline-links">FOR THE THRONE - RXVTY, TUMES &amp; AceTone</span>
+    <span class="inline-links">FORFEIT - 2hollis</span>
+    <span class="inline-links">forsaken xenon - jorj4423</span>
+    <a href="https://soundcloud.com/rorynearly20s/fprojiemkwlp" class="inline-links">fprojiemkwlp - Rory in early 20s</a>
+    <a href="https://soundcloud.com/tsarmusyk/abyss-motion-192-333-feat-sou" class="inline-links">(freedownload)ABYSS MOTION 192.333 feat.SOU w/ariiol - TSAR, SOU, ariiol</a>
+    <span class="inline-links">Fresh New Kicks - Dimitri K</span>
+    <a href="https://soundcloud.com/asukaplus/fss-romantic-theme-jersey" class="inline-links">fss romantic theme #jersey #baile - selah</a>
+    <a href="https://soundcloud.com/tononto2/fuck" class="inline-links">FUCK.wav. - heitonto</a>
+    <span class="inline-links">FUKOUNA GIRL - STOMACH BOOK</span>
+    <span class="inline-links">full bokko youchien - blednost.</span>
+    <a href="https://soundcloud.com/ariaveil/full-of-life" class="inline-links">full of life - ARIA VEIL</a>
+    <a href="https://soundcloud.com/c0ncernn/s3-e5" class="inline-links">fuuuuck we were supposed to wear argyle - leroy</a>
+    <a href="https://soundcloud.com/octavea/gambinos-inferno" class="inline-links">gambino&#x27;s inferno - Octavea</a>
+    <span class="inline-links">gamers don&#x27;t die - xaev</span>
+    <a href="https://soundcloud.com/erik_caldeira/gas" class="inline-links">GAS PEdal 【BUFFER〉 - erik caldeira</a>
+    <span class="inline-links">Gate - Omori</span>
+    <span class="inline-links">Genetsu Chintsu Ichigeki Hissatsu - ARM &amp; DJ TECHNORCH</span>
+    <span class="inline-links">Get On Outta Here - Family Force 5</span>
+    <a href="https://soundcloud.com/c0ncernn/get-ugly" class="inline-links">GET UGLY - leroy</a>
+    <span class="inline-links">Get Your Back Off the Wall - Family Force 5</span>
+    <span class="inline-links">Get Your Riot Gear - Five Iron Frenzy</span>
+    <a href="https://soundcloud.com/crafter2011/ghast-voices" class="inline-links">ghast voices - crafter2011</a>
+    <span class="inline-links">Ghostwire - KENTENSHI</span>
+    <span class="inline-links">Giants Among Men - Pleasantries</span>
+    <a href="https://soundcloud.com/laurel-572942456/3e4" class="inline-links">girl i need u to Spin - laurel</a>
+    <a href="https://soundcloud.com/lookatcurren/girl-talk" class="inline-links">GIRL TALK - .｡*ﾟ+.*.</a>
+    <a href="https://soundcloud.com/kuro-429308535/give-me-a-kitty-1" class="inline-links">give me a kitty - lovekurousa</a>
+    <span class="inline-links">Give Me Dis - Leo Cap</span>
+    <a href="https://soundcloud.com/satan-lilith-chain/gl" class="inline-links">gl - satan &amp; lilith chain</a>
+    <a href="https://soundcloud.com/comeandflipemoff/go-ahead-walk-away-from-the-mess-youve-created" class="inline-links">go ahead, walk away from the mess you&#x27;ve created - flipEMoff!!</a>
+    <span class="inline-links">GOD - 2hollis</span>
+    <span class="inline-links">God Shave the Queen (feat. Uchu*Kurage) - DJ TECHNORCH</span>
+    <a href="https://soundcloud.com/x_tamamo_x/godspeed" class="inline-links">GODSPEED - X TAMAMO X</a>
+    <span class="inline-links">golden promise - aldn</span>
+    <span class="inline-links">Good Time - carbine</span>
+    <span class="inline-links">Goodness and Beauty - Rai_</span>
+    <a href="https://soundcloud.com/rmdh-it/goreshit-fine-night" class="inline-links">Goreshit - Fine Night</a>
+    <a href="https://soundcloud.com/telemist/fine-night-remix-vip" class="inline-links">goreshit - fine night (telemist&#x27;s remix vip) - telemist, goreshit</a>
+    <span class="inline-links">Got It Bad - USAO</span>
+    <a href="https://soundcloud.com/frums/gote" class="inline-links">goTe - Frums</a>
+    <span class="inline-links">Gravity - John Mayer</span>
+    <span class="inline-links">Great Indoors - John Mayer</span>
+    <a href="https://soundcloud.com/frums/grode-decoherence" class="inline-links">grode(decoherence) - Frums</a>
+    <a href="https://soundcloud.com/frums/credits-ex" class="inline-links">[Groundbreaking 2015] Credits EX - Frums</a>
+    <span class="inline-links">Gutusl Electro - OMFO</span>
+    <span class="inline-links">Guuute Laune - Hardtekk Channel &amp; Der ZETT Live</span>
+    <span class="inline-links">Hades in the Dead of Winter - My Dead Girlfriend</span>
+    <a href="https://soundcloud.com/steejen/hdie" class="inline-links">hahaha DIE - steej</a>
+    <span class="inline-links">Halleluja (feat. ScubaPro) - Vintekk</span>
+    <span class="inline-links">HALLUCINATION, Vol. 2 - heapper</span>
+    <a href="https://soundcloud.com/ch3ssie/theycantimitateme" class="inline-links">&quot;hamcore009&quot; - @ch3ssie remix🎶#TheyCantImitateMe - chessie</a>
+    <span class="inline-links">Hard Impact - Vintekk</span>
+    <span class="inline-links">Harder Better Faster Stronger - Daft Punk</span>
+    <span class="inline-links">Hashi Dashi 2: Return of the Funubashi - Goreshit</span>
+    <span class="inline-links">HASSERFÜLLTES AFTERGE(SCH)RUPPE - Apothekker</span>
+    <a href="https://soundcloud.com/s777nn/haunt-me-x3" class="inline-links">haunt me x3 - s777n</a>
+    <a href="https://soundcloud.com/syzymusic2/brakence-jpop" class="inline-links">he went to the store and saw &quot;Brakence JPOP&quot; - https://starshapedexitwounds.tumblr.com/</a>
+    <a href="https://soundcloud.com/mg-mp333/he-who-guides-my-hands" class="inline-links">He Who Guides My Hands - MP3.ARCHIVED</a>
+    <a href="https://soundcloud.com/laurel-572942456/ep4" class="inline-links">headlock - laurel</a>
+    <span class="inline-links">Hell Kartell - Geehee &amp; Tunnel Factory</span>
+    <span class="inline-links">Hello - CAPSULE</span>
+    <a href="https://soundcloud.com/c0ncernn/s3-e2" class="inline-links">her head is soooo rolling!! love her - leroy</a>
+    <span class="inline-links">here with ME - metacore</span>
+    <span class="inline-links">here&#x27;s to you - Novalley</span>
+    <span class="inline-links">hero - breakcore - jorj1357</span>
+    <a href="https://soundcloud.com/mailpup/hewwo-owo" class="inline-links">HEWWO! ÒwÓ - MAILPUP</a>
+    <a href="https://soundcloud.com/marshall4/hex" class="inline-links">#HEXED__ - marshall4</a>
+    <span class="inline-links">#HEXED__.wav - marshall4</span>
+    <a href="https://soundcloud.com/rorynearly20s/himitsu-no-shuhlyadka" class="inline-links">=himitsu no shuhlyadka - Rory in early 20s</a>
+    <span class="inline-links">himitsu no shuhlyadka - Rory in early 20s</span>
+    <span class="inline-links">Hit List - Bleu Clair &amp; Drinks On Me</span>
+    <a href="https://soundcloud.com/satan-lilith-chain/hit-me-again-i-like-it" class="inline-links">hit me again, i like it - satan &amp; lilith chain</a>
+    <span class="inline-links">Hollywood Baby - 100 gecs</span>
+    <span class="inline-links">Homelessly Devoted to You - Five Iron Frenzy</span>
+    <a href="https://soundcloud.com/savekore/homer-club-remix" class="inline-links">HOMER CLUB REMIX - Savekore“</a>
+    <a href="https://soundcloud.com/steejen/homeswitcher" class="inline-links">homeswitcher - steej</a>
+    <span class="inline-links">Hooked on a Feeling - Blue Swede</span>
+    <span class="inline-links">How Can I Help You, Stardust﹖ (Loop&#x27;s theme)</span>
+    <span class="inline-links">how to got it bad - Sink Saiko</span>
+    <span class="inline-links">How To Teleport - Jane Remover</span>
+    <a href="https://soundcloud.com/xaev/acting-real-crazy" class="inline-links">.:HOW TROUSLED CAN U GET?:. (𝐔𝐩𝐝𝐚𝐭𝐞𝐝 𝐅𝐨𝐫 𝐓𝐡𝐞 𝐋𝐚𝐬𝐭 𝐅𝐮𝐜𝐤𝐢𝐧𝐠 𝐓𝐢𝐦𝐞) - xaev</a>
+    <span class="inline-links">Hubble - Actress</span>
+    <a href="https://soundcloud.com/satan-lilith-chain/hwbarsbfokhp" class="inline-links">hudson williams being a ravenous salacious beast for one krillion hours pansexual - satan &amp; lilith chain</a>
+    <span class="inline-links">Human Music - Rick and Morty &amp; Ryan Elder</span>
+    <span class="inline-links">Hurt - 2hollis</span>
+    <span class="inline-links">Hurt Me! - Sink Saiko</span>
+    <a href="https://soundcloud.com/user-709202560/sets/hyperflip-overture" class="inline-links">HYPERFLIP OVERTURE - Aquestion</a>
+    <a href="https://soundcloud.com/satan-lilith-chain/hyperpop-died-in-2020-and-this" class="inline-links">hyperpop died in 2020 and this is hell - satan &amp; lilith chain</a>
+    <span class="inline-links">Hypersynthetic - Akira Complex</span>
+    <a href="https://soundcloud.com/eruzaeruzaeruza/hypethey" class="inline-links">hypeThey - azure</a>
+    <span class="inline-links">Hëłlœ Kįttÿ - Alice Longyu Gao</span>
+    <span class="inline-links">i can make giratina rhyme with dingus - gingus</span>
+    <span class="inline-links">I Can Only Be Me - Mars Argo</span>
+    <span class="inline-links">I Can&#x27;t Even Remember My Own Name - Frums</span>
+    <a href="https://soundcloud.com/slashdmusic/slashd-i-cant-stop-making-good" class="inline-links">I can&#x27;t stop making good music [soundream.zip] - SlashD</a>
+    <a href="https://soundcloud.com/erik_caldeira/ayeayeaayea" class="inline-links">I CANT SPEAK, I CANT MOVE ❤ ❤ hurt sO gOOD... - erik caldeira</a>
+    <a href="https://soundcloud.com/zud2/i-could-never-stop-luvhack" class="inline-links">i could never stop (luvhack) - ayeduz</a>
+    <a href="https://soundcloud.com/user-905888909/i-dont-give-a-fck-about-femtanyl" class="inline-links">I DON&#x27;T GIVE A FCK ABOUT FEMTANYL - Shoebill</a>
+    <span class="inline-links">I Don&#x27;t Know (Extended Mix) - Erika</span>
+    <span class="inline-links">I Don&#x27;t Know Where I Came From - Kikiyama</span>
+    <span class="inline-links">I Don&#x27;t Mind Staying Up Late - Deathbrain</span>
+    <a href="https://soundcloud.com/cluli/i-feel-like" class="inline-links">I Feel Like... - cluli</a>
+    <span class="inline-links">I Fly to the Sky Forever - Kikiyama</span>
+    <span class="inline-links">i get gender envy from shadow the hedgehog - marshall4</span>
+    <span class="inline-links">i h8 the internet - lexycat</span>
+    <span class="inline-links">i hate when BOYS lie - leroy</span>
+    <a href="https://soundcloud.com/negimiso/i-keep-going-my-umadle-way" class="inline-links">I keep going my umadle way - negimiso</a>
+    <span class="inline-links">I KISSED A GIRL - illuszion &amp; EQUAL2</span>
+    <a href="https://soundcloud.com/crafter2011/thirteen" class="inline-links">i lied - crafter2011</a>
+    <a href="https://soundcloud.com/tayl0rz/itstrue" class="inline-links">i like to kill people for fun - TAYL0RZ</a>
+    <a href="https://soundcloud.com/arupero/i-love-you-my-mother-wants-me-dead-sped-up-ver" class="inline-links">i love you - my mother wants me dead (Sped Up Ver.) - ily</a>
+    <span class="inline-links">I Love You to Death - Family Force 5</span>
+    <span class="inline-links">i luvd u 2 - Sink Saiko</span>
+    <span class="inline-links">I Miss the Rage Breakcore - jorj4423</span>
+    <a href="https://soundcloud.com/c0ncernn/i-never-go-swimming-without-my-lip-liner" class="inline-links">i never go swimming without my lip liner - leroy</a>
+    <a href="https://soundcloud.com/skeinn/i-still-have-good-memories" class="inline-links">I still have good memories - SKeinn</a>
+    <span class="inline-links">i still hurt inside - when i become</span>
+    <span class="inline-links">I Wanna Be a Happy (feat. Uchu*Kurage &amp; Ojoh) - DJ TECHNORCH</span>
+    <span class="inline-links">I Want Power To Cut Me In Half - slippymudman</span>
+    <span class="inline-links">I Want Things to Be Beautiful - Devi McCallion</span>
+    <span class="inline-links">I Want Things To Be Beautiful **INSTRUMENTAL** - Devi McCallion</span>
+    <a href="https://soundcloud.com/hkmori/i-wish-i-were-asleep" class="inline-links">i wish i were asleep - hkmori</a>
+    <a href="https://soundcloud.com/jamieirl/i-wish-that-i-could-fall" class="inline-links">I Wish That I Could Fall - Jamie Paige</a>
+    <span class="inline-links">I Wish To Have a Happy End - イア / ia</span>
+    <a href="https://soundcloud.com/k4guya-sama/love-letter" class="inline-links">i&#x27;ll make you say it - shinomiya</a>
+    <a href="https://soundcloud.com/syzymusic2/im-god-edit-trying-to-make-dariacore-but-failing-really-hard" class="inline-links">i&#x27;m god edit (trying to make dariacore but failing really hard) - https://starshapedexitwounds.tumblr.com/</a>
+    <span class="inline-links">I&#x27;m Gonna Jizz On You - Sbassbear</span>
+    <span class="inline-links">I&#x27;M KILLING YOU (bonus track) - fresh jerma</span>
+    <span class="inline-links">Ice And Fire - Hexia &amp; L.E.W.</span>
+    <a href="https://soundcloud.com/luckycat-n-sound/icehaven-wivesamarch" class="inline-links">Icehaven w/ivesamarch - OKAYXAIREN</a>
+    <a href="https://soundcloud.com/metac0re/icky" class="inline-links">iCK OF A LIFETiME!!✧.* - metacore</a>
+    <span class="inline-links">idiot - saoirse dream</span>
+    <span class="inline-links">{Idle} - bliss3three</span>
+    <span class="inline-links">If I Am X of Child, (feat. Uchu*Kurage, Kuchikaseya Moira &amp; Ojoh) - DJ TECHNORCH</span>
+    <span class="inline-links">If I Could Be You - Jiyagi</span>
+    <span class="inline-links">If Only - Peodsgns</span>
+    <a href="https://soundcloud.com/byelog/if-snakes-in-the-wall-was-on-crack" class="inline-links">if snakes in the wall was on crack - logan</a>
+    <span class="inline-links">Ill - RoughSketch</span>
+    <a href="https://soundcloud.com/metac0re/im-feeling-headlocked" class="inline-links">IM FEELING... #HEADLOCKED - metacore</a>
+    <a href="https://soundcloud.com/foxcatboyo/iotipbw" class="inline-links">im on the inside personally but whatever - foxcatboyo</a>
+    <a href="https://soundcloud.com/crafter2011/eleven" class="inline-links">imposter sandwich - crafter2011</a>
+    <span class="inline-links">In the City - Sghenny</span>
+    <span class="inline-links">in the future - Bill Wurtz</span>
+    <span class="inline-links">In Through the out Door - Five Iron Frenzy</span>
+    <span class="inline-links">Industry Breaker - Invaderz &amp; ALBINO</span>
+    <span class="inline-links">innerschism - DJ UNIVXRSEL &amp; Sink Saiko</span>
+    <span class="inline-links">Innocent (DJ Technorch&#x27;s Hard Hop Remix) - M1dy</span>
+    <a href="https://soundcloud.com/asukaplus/insane-anime-obsessed-boyfriend-remix-kind-of" class="inline-links">insane anime obsessed boyfriend remix kind of - asukagender</a>
+    <span class="inline-links">Insane In the Brain - Cypress Hill</span>
+    <a href="https://soundcloud.com/xaev/buddy" class="inline-links">[𝐈𝐧𝐭𝐞𝐫𝐦𝐢𝐬𝐬𝐢𝐨𝐧] BE MY BUDDY 𝐼 𝒿𝓊𝓈𝓉 𝒸𝒶𝓃&#x27;𝓉 𝒹𝑒𝓃𝓎 - xaev</a>
+    <a href="https://soundcloud.com/dj-bamberino/internettechnique" class="inline-links">Internet Technique - Dj Bamberino, PUKE GIRL</a>
+    <a href="https://soundcloud.com/rand0ll/iphone" class="inline-links">iPhone 20 - randy</a>
+    <span class="inline-links">It Makes My Pee Pee Hard - Sbassbear</span>
+    <a href="https://soundcloud.com/alyxtrick/beauty" class="inline-links">it&#x27;s a beauty thing - Alyx Trick</a>
+    <span class="inline-links">it&#x27;s a beauty thing - trustt, xaev, 72crash</span>
+    <a href="https://soundcloud.com/femtanyl/its-time" class="inline-links">IT&#x27;S TIME - femtanyl</a>
+    <a href="https://soundcloud.com/tja117/party-rockers" class="inline-links">iThink ~co-op♪♪ MIX~ - 117★FC, jack</a>
+    <a href="https://soundcloud.com/jesterpomni/pom1" class="inline-links">j ashkd jhaskjd haksjg dklsajg dklasjh - pomni</a>
+    <span class="inline-links">Jack-In-The-Vox - T+Pazolite</span>
+    <a href="https://soundcloud.com/coltranecore/zeke-didnt-invent-dariacore-i-did" class="inline-links">jane didn&#x27;t &quot;invent dariacore&quot;, i did - coltrane</a>
+    <a href="https://soundcloud.com/gay-jazz/170-mtg-bolha-in-paris" class="inline-links">Jay-Z &amp; Kanye West - ****** In Paris (DJ LULAMOON Remix) - GAY JAZZ</a>
+    <span class="inline-links">Jefferson Aero Plane - Relient K</span>
+    <span class="inline-links">jinx〜♡ - lexycat</span>
+    <span class="inline-links">John L - black midi</span>
+    <span class="inline-links">Johnny johnny johnny - underscores</span>
+    <a href="https://soundcloud.com/lookatcurren/jump-up" class="inline-links">JUMP UP! - .｡*ﾟ+.*.</a>
+    <a href="https://soundcloud.com/guitarherobocchi/ep4" class="inline-links">jumping girls - guitarhero</a>
+    <a href="https://soundcloud.com/tja573/drumroll" class="inline-links">just drumroll the yellow notes! - 573★FC</a>
+    <a href="https://soundcloud.com/doraki_chang/kisshug06" class="inline-links">Just give me xxx during that time - doraki_chang</a>
+    <a href="https://soundcloud.com/xaevtheworld/neverender-cosmic-dust" class="inline-links">justice &amp; tame impala - neverender (xaev remix) - sharpenedswords.com</a>
+    <a href="https://soundcloud.com/grawinkel/kabuki" class="inline-links">Kabuki - Grawinkel, Mulinkee</a>
+    <span class="inline-links">Kagefumi - Hyakkei</span>
+    <a href="https://soundcloud.com/milkypossum/a9cc26d5-7427-4889-a3e3-cf20c4bb4958" class="inline-links">KAGOSHIMA - milkypossum</a>
+    <span class="inline-links">kagura. - blednost.</span>
+    <a href="https://soundcloud.com/djebrayass/sets/kaifu-djeb-take-control" class="inline-links">KAIFU &amp; djeb - TAKE CONTROL</a>
+    <a href="https://soundcloud.com/user-430966482/kanon-break" class="inline-links">KANON BREAK - mashiro</a>
+    <a href="https://soundcloud.com/1tundra1/kaori" class="inline-links">Kaori - TUNDRA!</a>
+    <span class="inline-links">Kaoss - BEATFORGE</span>
+    <a href="https://soundcloud.com/femtanyl/katamri" class="inline-links">KATAMRI - Femtanyl</a>
+    <a href="https://soundcloud.com/junnboi-2/keno988-reanimation-shitty-remix" class="inline-links">[Keno9988] REANIMATION (shitty Remix) - junnboii</a>
+    <a href="https://soundcloud.com/c0ncernn/s3-e8" class="inline-links">kick of a lifetime - leroy</a>
+    <a href="https://soundcloud.com/metac0re/kill" class="inline-links">kill me thru the PHONE!! ★ - metacore</a>
+    <span class="inline-links">Kira Kira Waltz - Kikiyama</span>
+    <a href="https://soundcloud.com/lerdnay/kmoe-crush-dj-yandrel-flip" class="inline-links">kmoe - crush [ lerdnay&#x27;s &quot;dj yandrel&quot; flip ]</a>
+    <a href="https://soundcloud.com/eliminatemusic/knock2-gettin-hott-eliminate-remix" class="inline-links">KNOCK2 - GETTIN&#x27; HOTT (ELIMINATE REMIX) - Eliminate*</a>
+    <a href="https://soundcloud.com/gelatinousfather/jay1" class="inline-links">know ur name - jay</a>
+    <span class="inline-links">Konamicore (feat. erdo &amp; Fur:Trash) - metacore</span>
+    <a href="https://soundcloud.com/metac0re/konamicore" class="inline-links">konamicore (ft. chester + fur:trash) - metacore, erdo, Fur:Trash</a>
+    <span class="inline-links">Krunk - EQUAL2</span>
+    <a href="https://soundcloud.com/billiummoto/my-love" class="inline-links">Kuba Oms - My Love (Raphlesia &amp; BilliumMoto Remix)</a>
+    <a href="https://soundcloud.com/kuro-429308535/kurostalgia-3" class="inline-links">kurostalgia - lovekurousa</a>
+    <span class="inline-links">Kwik Flip | YTPMV - 90´s or 20´s cartoons</span>
+    <a href="https://soundcloud.com/furtrash/whos-afraid" class="inline-links">【Kyoku 2024】fur:trash - who&#x27;s afraid?【osu!】</a>
+    <span class="inline-links">(L)MIRL - Deftones</span>
+    <a href="https://soundcloud.com/deathmasknl/uk-lalala" class="inline-links">LaLaLa - UK</a>
+    <a href="https://soundcloud.com/gladdepaling/laserstraal" class="inline-links">laserstraal - gladde paling</a>
+    <a href="https://soundcloud.com/x_tamamo_x/last-spurt" class="inline-links">LAST SPURT - X TAMAMO X</a>
+    <span class="inline-links">Launch World (Entropy13 Remix) - DJ TECHNORCH</span>
+    <a href="https://soundcloud.com/f104t1ng000/learning-how-to-derp" class="inline-links">learning how to derp!! - 浮遊</a>
+    <a href="https://soundcloud.com/furtrash/leash" class="inline-links">LEASH - fur:trash</a>
+    <a href="https://soundcloud.com/deepdarkdangerous/leo-cap-give-me-dis-ddd075" class="inline-links">Leo Cap - Give Me Dis (DDD075)</a>
+    <a href="https://soundcloud.com/atvmxxi/02-atvmxxi-leo-says" class="inline-links">Leo Says - ATVMXXI</a>
+    <a href="https://soundcloud.com/spring-on-the-avenue/leroy-s3-e2b-lost-episode-its" class="inline-links">leroy - S3 E2b [LOST EPISODE] it&#x27;s giving cher</a>
+    <a href="https://soundcloud.com/yearnsyearnsyearns/leroy-yes-i-have-a-girlfriend-and-her-iq-is-4037-bonus-trackhq-version" class="inline-links">leroy - yes i have a girlfriend and her IQ is 4,037 (bonus track)(HQ version)</a>
+    <span class="inline-links">Let Go - Frou Frou</span>
+    <span class="inline-links">Let It Happen - Tame Impala</span>
+    <a href="https://soundcloud.com/nujioh/kanonno" class="inline-links">let the colors fly - nujioh</a>
+    <span class="inline-links">Let You Down - STOMACH BOOK</span>
+    <span class="inline-links">Levels - Jiyagi</span>
+    <a href="https://soundcloud.com/lostfrog/sets/complex-numbers" class="inline-links">[LF271MP3] V.A. - COMPLEX NUMBERS - Lost Frog Productions</a>
+    <span class="inline-links">Libet&#x27;s delay - The Caretaker</span>
+    <span class="inline-links">life as z0mbie - Zhnoi</span>
+    <a href="https://soundcloud.com/nevergetusedtopeople/lifeletterslongversion" class="inline-links">Life Letters(Long Version) - Never Get Used To People</a>
+    <a href="https://soundcloud.com/moeshop/light-up-diveo-remix" class="inline-links">LIGHT UP (Diveo Remix) - moe shop</a>
+    <a href="https://soundcloud.com/x_tamamo_x/lightning-girl" class="inline-links">LIGHTNING GIRL - X TAMAMO X</a>
+    <a href="https://soundcloud.com/cat-eyeliner/like-me" class="inline-links">like me (2023) - tiffany</a>
+    <span class="inline-links">Like Something I Missed - Five Iron Frenzy</span>
+    <a href="https://soundcloud.com/crafter2011/seven" class="inline-links">loading terrain - crafter2011</a>
+    <span class="inline-links">Loansharks (feat. gabby start) - underscores</span>
+    <span class="inline-links">Locals (Girls like us) - underscores &amp; gabby start</span>
+    <a href="https://soundcloud.com/luca-blikslager/loffciamcore-at-least-speedcore-artists-arent-in-it-for-the-money-with-imil" class="inline-links">Loffciamcore - At Least Speedcore Artists Aren&#x27;t In It For The Money (with Imil)</a>
+    <span class="inline-links">lollipop - lexycat</span>
+    <a href="https://soundcloud.com/signinwithappleuser2/vibing-outside-the-supermarket-at-1am" class="inline-links">lollipop - vibing outside the supermarket at 1am - sign in with apple user</a>
+    <a href="https://soundcloud.com/guitarherobocchi/ep1" class="inline-links">lonely rolling bocchi - guitarhero</a>
+    <span class="inline-links">Lonesome for Her Heroes - Five Iron Frenzy</span>
+    <span class="inline-links">Lose Yourself to Dance - Daft Punk &amp; Pharrell Williams</span>
+    <span class="inline-links">Lost Bitches - Coconuts</span>
+    <span class="inline-links">Lost Fragments - Glitchtrode</span>
+    <span class="inline-links">Love Gone Wrong - Family Force 5</span>
+    <span class="inline-links">Love Love Love You I Love You (Eye&#x27;s By Eyes Remix) - DJ TECHNORCH</span>
+    <a href="https://soundcloud.com/c0ncernn/loveangelmusicbaby" class="inline-links">LOVE.ANGEL.MUSIC.BABY. - leroy</a>
+    <a href="https://soundcloud.com/kuraideth/lovebomb-manipulation" class="inline-links">lovebomb manipulation - kuraideth</a>
+    <a href="https://soundcloud.com/feelgxxdsoill/luv-n-peace" class="inline-links">luv n peace - soill</a>
+    <span class="inline-links">⚜ luxury (sparkle 4 me) ˚。⋆ - lexycat</span>
+    <span class="inline-links">M (feat. Uchu*Kurage &amp; Ojoh) - DJ TECHNORCH</span>
+    <span class="inline-links">M01bgm</span>
+    <span class="inline-links">M02bgm</span>
+    <span class="inline-links">M05bgm</span>
+    <span class="inline-links">M0bbgm</span>
+    <span class="inline-links">M2cbgm</span>
+    <a href="https://soundcloud.com/cluli/made-me-more-observative" class="inline-links">made me more observative - cluli</a>
+    <a href="https://soundcloud.com/star-the-sky-star/lune" class="inline-links">🌙 madeon - la lune (☆the sky remix☆) 🌙 - ☆the sky☆</a>
+    <span class="inline-links">Madrigale - Anthony Septim</span>
+    <a href="https://soundcloud.com/rorynearly20s/mafuyu-ni-aimasho" class="inline-links">Mafuyu ni aimashō - Rory in early 20s</a>
+    <a href="https://soundcloud.com/ugmaxxing/magic-girl-pilled" class="inline-links">magic girl pilled - ug00001</a>
+    <span class="inline-links">Magic I Want U - Jane Remover</span>
+    <span class="inline-links">Magic I Want U - Jane Remover</span>
+    <span class="inline-links">Magic Mamaliga - OMFO</span>
+    <span class="inline-links">Main Menu Theme - Studio EIM</span>
+    <span class="inline-links">Mall Music 2 - Hideki Okugawa</span>
+    <span class="inline-links">Mambo No. 5 (a Little Bit of...) - Lou Bega</span>
+    <a href="https://soundcloud.com/kysn/manga-time-kirara-with-some" class="inline-links">manga time kirara with some weird snare - kiyose</a>
+    <span class="inline-links">Marc Maron - Dan Harmon</span>
+    <span class="inline-links">Marlene Dietrich - black midi</span>
+    <span class="inline-links">marshall4 has been expelled from mushroom kingdom community college (feat. Kaydence May)</span>
+    <span class="inline-links">Mary Had A Little Papaya - Emray</span>
+    <a href="https://soundcloud.com/emraybc/marycore" class="inline-links">MARYcore - Emray</a>
+    <a href="https://soundcloud.com/xaev/homeswitcher" class="inline-links">mashups aren&#x27;t real music imagine making them - xaev</a>
+    <a href="https://soundcloud.com/laichhhh/matchbox-seance" class="inline-links">⍣ °. matchbox seance * ⊹ - laich</a>
+    <span class="inline-links">MC John - Dan Harmon</span>
+    <span class="inline-links">mememe - 100 gecs</span>
+    <a href="https://soundcloud.com/divetotheheart/783-park" class="inline-links">Memories consume....... like opening the wound. I&#x27;m picking me apart again.... - ང།སཇ ཎ༳ ཎལཇ ལཇཅཁ༒</a>
+    <span class="inline-links">mending elytra - crafter2011</span>
+    <span class="inline-links">Midnight Egoism (feat. Earendel) - 3R2 &amp; Dark Paradise Records</span>
+    <span class="inline-links">Miii Su De Kila - Loli in early 20s</span>
+    <span class="inline-links">millenniums-spiciest-honey (feat. Tdstr) - p9jm</span>
+    <span class="inline-links">Minish Village - Mitsuhiko Takano</span>
+    <span class="inline-links">Misplace - Jane Remover</span>
+    <span class="inline-links">Modify - Lemon Demon</span>
+    <span class="inline-links">molliy - maedasalt</span>
+    <span class="inline-links">Money Boney - OMFO</span>
+    <span class="inline-links">money machine - 100 gecs</span>
+    <a href="https://soundcloud.com/metac0re/trbls" class="inline-links">MONEY TROUBLE$$$ - metacore</a>
+    <a href="https://soundcloud.com/lookatcurren/monitoringrmx" class="inline-links">Monitoring (RMX) - .｡*ﾟ+.*.</a>
+    <span class="inline-links">Monoko - Kikiyama</span>
+    <span class="inline-links">MONTAGEM DESCE (Slow) - LUNNA TESSA</span>
+    <span class="inline-links">MONTAGEM VOZES TALENTINHO - heapper &amp; DJ JUAN</span>
+    <a href="https://soundcloud.com/yurie-hitotsubashi/mitama" class="inline-links">ｍｔま - k46a</a>
+    <span class="inline-links">Mugshot - Superior Cornrows</span>
+    <span class="inline-links">Munteanul 2000 - OMFO</span>
+    <span class="inline-links">My Diorama - STOMACH BOOK</span>
+    <a href="https://soundcloud.com/xaev/weird" class="inline-links">my friends are so weird - xaev</a>
+    <span class="inline-links">My Gabber Is Your Gabba - DJ TECHNORCH</span>
+    <a href="https://soundcloud.com/haroldharoldharold/ep3" class="inline-links">my Life is likea boner (WOW :O - harold</a>
+    <a href="https://soundcloud.com/goreshit/sets/my-love-feels-all-wrong" class="inline-links">my love feels all wrong. - goreshit</a>
+    <a href="https://soundcloud.com/hkmori/my-love-keeps-my-weak-heart-beating" class="inline-links">my love keeps my weak heart beating - hkmori</a>
+    <span class="inline-links">My Mission Has Been Compromised! - marshall4</span>
+    <a href="https://soundcloud.com/elw00d/my-music-is-mid-and-thats-peak-i-will-never-be-peak-and-thats-not-mid" class="inline-links">my music is mid, and that&#x27;s peak. i will never be peak, and that&#x27;s not mid - elwood</a>
+    <a href="https://soundcloud.com/jugong_be_in_danger/my-new-talking-box-16" class="inline-links">my new talking box 16 - Dugong</a>
+    <span class="inline-links">My Stupid Mouth - John Mayer</span>
+    <span class="inline-links">My Time - bo en</span>
+    <span class="inline-links">my walls said im perfect - Zhnoi</span>
+    <span class="inline-links">My Way - Frank Sinatra</span>
+    <a href="https://soundcloud.com/furtrash/nah-im-out-of-title-ideas" class="inline-links">nah i&#x27;m out of title ideas - fur:trash</a>
+    <a href="https://soundcloud.com/dot-osaka/nah-u-just-gotta-dance" class="inline-links">nah, U just gotta dance - .osaka</a>
+    <a href="https://soundcloud.com/flayos/idk" class="inline-links">Name your track №2 - Flayos</a>
+    <a href="https://soundcloud.com/femtanyl/nastywerkkkk" class="inline-links">NASTYWERKKKK! - femtanyl &amp; ISSBROKIE</a>
+    <span class="inline-links">Near DT, MI - black midi</span>
+    <span class="inline-links">Nekomata&#x27;97 - NANORAY</span>
+    <span class="inline-links">Neon - John Mayer</span>
+    <span class="inline-links">Nevada Tan - blednost.</span>
+    <span class="inline-links">NEVER LET THIS FEELING GO - NØVAR</span>
+    <a href="https://soundcloud.com/furtrash/new-notification-dopamine" class="inline-links">new notification dopamine - fur:trash</a>
+    <a href="https://soundcloud.com/chokobread/newgrounds-ukg" class="inline-links">Newgrounds UKG - CHOKOBREAD</a>
+    <a href="https://soundcloud.com/steejen/newmoon-island" class="inline-links">newmoon island - steej</a>
+    <span class="inline-links">Newsuit - marshall4</span>
+    <span class="inline-links">Next Time, This Time - Jim Croce</span>
+    <a href="https://soundcloud.com/furtrash/nice-opinion-one-small-issue" class="inline-links">nice opinion, one small issue - fur:trash</a>
+    <span class="inline-links">Night Answers - Rory in early 20s</span>
+    <span class="inline-links">night lights - timesgone &amp; Sxnctuary</span>
+    <a href="https://soundcloud.com/arial_heartwave/nightshade" class="inline-links">Nightshade - [-^v-], Attoclef</a>
+    <span class="inline-links">No Chill (feat. Blues) - Phatworld</span>
+    <span class="inline-links">No Hesitation - Guiberz</span>
+    <span class="inline-links">No Idea - Thorpey</span>
+    <span class="inline-links">No Such Thing - John Mayer</span>
+    <a href="https://soundcloud.com/mg-mp333/no-witnesse-mp3" class="inline-links">NO//WITNESSES.MP3 - MP3.ARCHIVED</a>
+    <a href="https://soundcloud.com/kanromusic/applejuice" class="inline-links">☆NoAki☆ x Kanro - APPLE JUICE - ☆NoAki☆, Kanro</a>
+    <a href="https://soundcloud.com/emraybc/noisy-papaya" class="inline-links">Noisy Papaya - Emray</a>
+    <span class="inline-links">nomore - saoirse dream</span>
+    <span class="inline-links">Non-Threatening - The Ladies</span>
+    <a href="https://soundcloud.com/skuzbum/noscope" class="inline-links">.NOSCOPE w. alyx trick - skuzbum, alyx trick</a>
+    <span class="inline-links">nostalgia - FlowerBoyDeMii, LuvExpired &amp; maeyuuki</span>
+    <a href="https://soundcloud.com/casutheciciglazer/not-the-best-but-will" class="inline-links">not the best but will definitely beat the rest - Clogo</a>
+    <span class="inline-links">nothing - llwll</span>
+    <span class="inline-links">Numbers - Omori</span>
+    <a href="https://soundcloud.com/nuphory/love" class="inline-links">❯ nuphory // love &amp; devotion</a>
+    <a href="https://soundcloud.com/nuphory/rhythm" class="inline-links">❯ nuphory — RHYTHM FROM MY DRUMS // RALLY HOUSE</a>
+    <span class="inline-links">Obby soda - xaev &amp; mopearound</span>
+    <span class="inline-links">Od Srca - Boban Marković Orkestar</span>
+    <a href="https://soundcloud.com/nyxies/oddwin-sample-challenge-6" class="inline-links">oddwin sample challenge 6 - nyxies</a>
+    <span class="inline-links">Oh So U Stole My Pencil?? ...Yeah Imma Get That Back In Blood - sxth2</span>
+    <span class="inline-links">Old 45&#x27;s - Chromeo</span>
+    <span class="inline-links">Omgyjya-Switch7 - Aphex Twin</span>
+    <span class="inline-links">On a Hill Shining Feet - Kikiyama</span>
+    <span class="inline-links">One Heart Hypnosis - Five Iron Frenzy</span>
+    <span class="inline-links">one last 2win - Yandere, Hiyori &amp; namyu</span>
+    <a href="https://soundcloud.com/yeahhbuzz/one-more-win-1" class="inline-links">One More Win (Ridge Racer) - yeahhbuzz</a>
+    <a href="https://soundcloud.com/pinkneontokyo/oogimix-honolulu-8-pntcs0004" class="inline-links">oogimix - Honolulu 8月 サングラス [PNTCS0004] - ピンクネオン東京</a>
+    <span class="inline-links">OPEN THE GATES - RXVTY, MR.BASS &amp; ZAAG</span>
+    <a href="https://soundcloud.com/ryncintra/jane-remover-otw-2021ver" class="inline-links">OTW 2021ver - jane remover</a>
+    <a href="https://soundcloud.com/ac03x45dh3/ouhhh" class="inline-links">Ouhhh - ac03x45dh3 [DISCONTINUED]</a>
+    <span class="inline-links">Out of Space - Phatworld</span>
+    <a href="https://soundcloud.com/c0ncernn/outside" class="inline-links">outside - leroy</a>
+    <span class="inline-links">P.T.A. - Masafumi Takada</span>
+    <span class="inline-links">Paralysis of Absurdity! - Loli in early 20s</span>
+    <span class="inline-links">paranoia - KENTENSHI</span>
+    <a href="https://soundcloud.com/c0ncernn/parental-rift" class="inline-links">parental rift - leroy</a>
+    <span class="inline-links">Partners - Investigation (Synth Version) - Nima Fakhrara</span>
+    <span class="inline-links">Patient 666 - Cracky Koksberg</span>
+    <a href="https://soundcloud.com/metac0re/percussion" class="inline-links">perc of a lifetime - metacore</a>
+    <span class="inline-links">Pest - Vylet Pony</span>
+    <a href="https://soundcloud.com/jakechudnow/01-214a-philadelphia" class="inline-links">Philadelphia - Jake Chudnow</a>
+    <a href="https://soundcloud.com/asingersresolve/episode3" class="inline-links">pink-haired... devil. - musicclub</a>
+    <a href="https://soundcloud.com/yatashi-gang-63564467/pinkhaired2-spotify" class="inline-links">PINKHAIRED2 (spotify) - yatashigang</a>
+    <span class="inline-links">Pirupi! F**k!! - Goreshit</span>
+    <span class="inline-links">Plain Weave - NBSPLV</span>
+    <a href="https://soundcloud.com/pm04034/download-dopamine-utorrent-one-link" class="inline-links">pm04034 - download dopamine utorrent one link - lanelanelane</a>
+    <a href="https://soundcloud.com/pm04034/goat-repellent" class="inline-links">pm04034 - goat repellent - lanelanelane</a>
+    <a href="https://soundcloud.com/pm04034/me-and-the-guys-in-general-vc-at-333am" class="inline-links">pm04034 - me and the guys in #general-vc at 3:33am - lanelanelane</a>
+    <a href="https://soundcloud.com/pm04034/movies-for-guys-and-songs-for-girls" class="inline-links">pm04034 - movies for guys and songs for girls - lanelanelane</a>
+    <a href="https://soundcloud.com/pm04034/they-have-a-crush-on-you" class="inline-links">pm04034 - they have a crush on you - lanelanelane</a>
+    <span class="inline-links">Poisonous Scarlet Night - Bloody Mercury</span>
+    <a href="https://soundcloud.com/roerdtm/polynya" class="inline-links">Polynya (feat. 星尘) 【F/C The First Node】 - roər</a>
+    <span class="inline-links">Ponico - Kikiyama</span>
+    <a href="https://soundcloud.com/dovvemusic/porter-robinson-dullscythe-dovve-edit" class="inline-links">Porter Robinson - dullscythe (DOVVE Edit)</a>
+    <a href="https://soundcloud.com/metac0re/postirony" class="inline-links">post irony - metacore</a>
+    <span class="inline-links">poster boy - 2hollis</span>
+    <a href="https://soundcloud.com/emraybc/pp-y4" class="inline-links">PP-Y4 - Emray</a>
+    <span class="inline-links">PPAPTEKK - DIPIENS &amp; HRXSTAL</span>
+    <span class="inline-links">Precious Thing - Olli</span>
+    <span class="inline-links">Pretender - Jane Remover</span>
+    <span class="inline-links">PrettyLIAR_fullvox - marshall4</span>
+    <span class="inline-links">Princess Cuckoo - Vylet Pony</span>
+    <span class="inline-links">Prodigal (feat. underscores) - DJ Re:code</span>
+    <a href="https://soundcloud.com/chokobread/producer-challenge-1" class="inline-links">Producer Challenge - CHOKOBREAD</a>
+    <a href="https://soundcloud.com/rreali/prologue" class="inline-links">prologue - reali</a>
+    <span class="inline-links">Protocol Seven - C!erra My$t</span>
+    <span class="inline-links">PROTOTYP [120-169 BPM] - Apothekker</span>
+    <a href="https://soundcloud.com/pukegirlcore/bcc21" class="inline-links">PUKE GIRL - BatCreditCard2.1</a>
+    <span class="inline-links">Pulsar (Boss 2 Theme) - mia cedeno</span>
+    <a href="https://soundcloud.com/ozdubs/q100-x-oz-x-flo-shakedown" class="inline-links">q100 X ØZ X FLO - Shakedown - q100, ØZ &amp; FLO</a>
+    <span class="inline-links">QKThr - Aphex Twin</span>
+    <a href="https://soundcloud.com/artikal-music-uk/quasar-sound-system-addict-vip" class="inline-links">Quasar - Sound System Addict VIP</a>
+    <span class="inline-links">Queen of Venus - FLAVOR FOLEY</span>
+    <span class="inline-links">Radiator - Family Force 5</span>
+    <span class="inline-links">raw meat - awerewa</span>
+    <a href="https://soundcloud.com/hkmori/retitled" class="inline-links">re:titled - hkmori</a>
+    <span class="inline-links">Ready or Not - Cyber Gunz &amp; FOXHAUNT</span>
+    <span class="inline-links">Ready2flow - CubeNatural &amp; Metaroom</span>
+    <a href="https://soundcloud.com/spaceystarjester/reality-is-often-a-simulation" class="inline-links">Reality Is Often A Simulation - Spacey✩Jester</a>
+    <span class="inline-links">Red Blood Cell - Coakira</span>
+    <span class="inline-links">Release the Kraken (Sefa Remix) - Destructive Tendencies &amp; Warface</span>
+    <a href="https://soundcloud.com/kokomisavestheworld/relivethefun" class="inline-links">Relive the Fun... - &lt;* ))&gt;&lt;&lt;</a>
+    <span class="inline-links">Remix 8 - Masami Yone, Tsunku</span>
+    <a href="https://soundcloud.com/tania-lopez-534950432/rhythm-heaven-ds-ost-remix-8" class="inline-links">Rhythm Heaven(DS)-OST Remix 8 - CharlesOst</a>
+    <a href="https://soundcloud.com/freddybears/shift1" class="inline-links">rickety beauty - $8.10</a>
+    <a href="https://soundcloud.com/c0ncernn/ricky-bobby" class="inline-links">ricky bobby - leroy</a>
+    <a href="https://soundcloud.com/satan-lilith-chain/ridiculositinessful" class="inline-links">ridiculositinessful - satan &amp; lilith chain</a>
+    <a href="https://soundcloud.com/c0ncernn/tear-me-apart" class="inline-links">RIGHT NOWWW (TEAR ME APART) - leroy</a>
+    <span class="inline-links">ROT FOR CLOUT (feat. Visualeyes) - Jamie Paige</span>
+    <a href="https://soundcloud.com/nanodesu0516/666nanodesubootleg" class="inline-links">Roughsketch - 666(Nanodesu&#x27;s Elect&quot;6&quot; Swing Bootleg) - ！すでのな/Nanodesu</a>
+    <span class="inline-links">Royal Blue Walls - Jane Remover</span>
+    <a href="https://soundcloud.com/luvhack/rtx5090" class="inline-links">rtx5090 - luvhack(＠luvhack)</a>
+    <a href="https://soundcloud.com/48dredge/run-away-tonycomputerlove" class="inline-links">Run away (tonycomputerlove) - 48Dredge</a>
+    <span class="inline-links">Run-Around - Blues Traveler</span>
+    <a href="https://soundcloud.com/themetaroom/snuffy" class="inline-links">S.N.U.F.F.Y (Official Theme) - Metaroom</a>
+    <a href="https://soundcloud.com/cluli/get-a-clu" class="inline-links">S1 E1 get a clu - cluli</a>
+    <a href="https://soundcloud.com/cluli/tf-we-gon-do-in-our-thinking-chair" class="inline-links">S1 E2 tf we gon do in our thinking chair - cluli</a>
+    <a href="https://soundcloud.com/cluli/the-fog-isnt-actually-coming-right" class="inline-links">S1 E3 the fog isn&#x27;t actually coming, right? - cluli</a>
+    <a href="https://soundcloud.com/cluli/i-was-never-book-smart-im-clue-smart" class="inline-links">S1 E4 i was never book smart im clue smart - cluli</a>
+    <a href="https://soundcloud.com/cluli/we-found-a-spooky-clue" class="inline-links">S1 E6 we found a Spooky clue - cluli</a>
+    <a href="https://soundcloud.com/carbin3/smokingskul" class="inline-links">S1 E8 - daria morgan dilfer is sirtting somfing - lorey</a>
+    <a href="https://soundcloud.com/cluli/holiday-special" class="inline-links">S1 E9 holiday special - cluli</a>
+    <a href="https://soundcloud.com/cluli/been-a-minute" class="inline-links">S2 E1 been a minute - cluli</a>
+    <a href="https://soundcloud.com/avis-musicaly/complextro" class="inline-links">S2 E10 ****? reali? reallerr? idk just make complextro - AVIS</a>
+    <a href="https://soundcloud.com/cluli/oh-my-fault" class="inline-links">S2 E2 oh my fault... - cluli</a>
+    <a href="https://soundcloud.com/cluli/s2-e3-get-groovy" class="inline-links">S2 E3 get Groovy - cluli</a>
+    <a href="https://soundcloud.com/cluli/s2-e5-still-rainin" class="inline-links">S2 E5 still rainin - cluli</a>
+    <a href="https://soundcloud.com/cluli/s2-e6-during-christmas-and-pride-month-cuz-in-my-world-everyday-is-both" class="inline-links">S2 E6 wait a minute... - cluli</a>
+    <a href="https://soundcloud.com/cluli/hiii" class="inline-links">S2 E7 hiii - cluli</a>
+    <span class="inline-links">S2S - STVSH &amp; Pryzms</span>
+    <a href="https://soundcloud.com/carbin3/alasen" class="inline-links">S5 E3 - nettspxnd partyy town why are you happy - lorey</a>
+    <a href="https://soundcloud.com/xaevtheworld/taste" class="inline-links">sabrina carpenter - taste (xaev remix) - sharpenedswords.com</a>
+    <span class="inline-links">Sad Song - Paul Williams</span>
+    <a href="https://soundcloud.com/volta342/sagashimono" class="inline-links">SAGASHIMONO - VOLTA</a>
+    <span class="inline-links">Salmon Cannon - NANORAY</span>
+    <a href="https://soundcloud.com/soulminus/sara-i" class="inline-links">sara, i - SOULMINUS</a>
+    <span class="inline-links">Sarkophag - Junkzz</span>
+    <span class="inline-links">Satellite from days of old, lead me to your access code - BLKSMIITH</span>
+    <span class="inline-links">Saturation Point - DJ TECHNORCH</span>
+    <span class="inline-links">Sayonara Cross Teck - Miraidempa</span>
+    <span class="inline-links">Schnuffelcore - dashie</span>
+    <span class="inline-links">Search Party - Jane Remover</span>
+    <span class="inline-links">See You Never - T+Pazolite &amp; RoughSketch</span>
+    <span class="inline-links">...See You To_No_More - Eslxst</span>
+    <a href="https://soundcloud.com/shadysidechainlabel/senk-i-hate-whistling-original-mix-yuna-ep-epmau27-shady-sidechain-label" class="inline-links">Senk - I Hate Whistling (Original Mix) (Yuna EP) (EPMAU27) (Shady SideChain Label)</a>
+    <a href="https://soundcloud.com/timur38044/serebro-otpusti-menya-1" class="inline-links">SEREBRO - ОТПУСТИ МЕНЯ (hardstyle remix by DJ DR4GM4SHROOM) - Apherius Corneas</a>
+    <a href="https://soundcloud.com/a7ndtirxh5cm/serious-crush-wav" class="inline-links">Serious Crush - 輪廻の蛇 Ouroboros</a>
+    <a href="https://soundcloud.com/aquasine/servers-go-offline-tomorrow" class="inline-links">servers go offline tomorrow - AQUASINE</a>
+    <span class="inline-links">Shadows - Diztorted &amp; Maintrex</span>
+    <span class="inline-links">Share It With Me (Nico Hartikainen of Danger Radio Remix) - Family Force 5</span>
+    <span class="inline-links">Sheffield Sound - Phatworld</span>
+    <span class="inline-links">Shelter - Bisweed</span>
+    <span class="inline-links">Shia LaBeouf Live - Rob Cantor</span>
+    <a href="https://soundcloud.com/senz57/shinonome" class="inline-links">shinonome - senz</a>
+    <a href="https://soundcloud.com/bass_dot/shishiro-dub" class="inline-links">Shishiro Dub - Holo Bass</a>
+    <span class="inline-links">Shitcorebabes - Shoebill</span>
+    <span class="inline-links">Shogun - Toshimichi Isoe</span>
+    <span class="inline-links">Shout - Tears for Fears</span>
+    <a href="https://soundcloud.com/metac0re/grindr" class="inline-links">shut up!! - metacore</a>
+    <a href="https://soundcloud.com/ironw0rk/sickofit" class="inline-links">&quot;sick of your shit&quot;? Yes. Yes I am. - blacksmith</a>
+    <span class="inline-links">sideFX - lynU</span>
+    <a href="https://soundcloud.com/prodbytact/sidekicking-some-asses-in-the-loudness-war-2hoadc" class="inline-links">sidekicking some asses in the loudness war (2HOADC) - tact. (hiatus)</a>
+    <span class="inline-links">Silent Farewell - Gutterpink</span>
+    <a href="https://soundcloud.com/easyname/silly-300bpm-thing" class="inline-links">silly 300bpm thing - easynam</a>
+    <span class="inline-links">Silver Lights - Coconuts</span>
+    <a href="https://soundcloud.com/scanrecs/simplifi-you" class="inline-links">simplifi - you</a>
+    <a href="https://soundcloud.com/ben_zin/singer-of-deeps" class="inline-links">Singer Of Deeps - Benzin</a>
+    <span class="inline-links">Sixtyten - Boards of Canada</span>
+    <a href="https://soundcloud.com/emraybc/sleepcollapse" class="inline-links">Sleep//Collapse - Emraybc</a>
+    <a href="https://soundcloud.com/i5glkptvlhyz/sleepdata_1" class="inline-links">SleepData_1 - Re:少女ゲーム研究会</a>
+    <a href="https://soundcloud.com/i5glkptvlhyz/sleepdata_3" class="inline-links">SleepData_3 - Re:少女ゲーム研究会</a>
+    <span class="inline-links">Sleepless - Andy Stott</span>
+    <span class="inline-links">Smooth Jazz - Dan Harmon</span>
+    <a href="https://soundcloud.com/rune711/snapchat-games-complaint-157" class="inline-links">snapchat games complaint #157 - rune711</a>
+    <a href="https://soundcloud.com/c0ncernn/snare-of-a-lifetime" class="inline-links">snare of a lifetime - leroy</a>
+    <span class="inline-links">snatch the cat back - leroy</span>
+    <span class="inline-links">Snibbit - Klaus Veen</span>
+    <a href="https://soundcloud.com/steejen/snowpoint-city" class="inline-links">snowpoint city - steej</a>
+    <span class="inline-links">So jealous of your friends - Gutterpink</span>
+    <span class="inline-links">So We Sing - Five Iron Frenzy</span>
+    <span class="inline-links">So What? - Jane Remover</span>
+    <span class="inline-links">Some Guy On Twitter - metacore</span>
+    <span class="inline-links">SOMEONE LIKE YOU.. - Apothekker</span>
+    <span class="inline-links">Something About Us - Daft Punk</span>
+    <span class="inline-links">Something In The Way - Nirvana</span>
+    <span class="inline-links">Soul Free - George Michael</span>
+    <a href="https://soundcloud.com/orangekn1ght/soulsister" class="inline-links">soul sister - ignite</a>
+    <a href="https://soundcloud.com/futonnice/h4yhh1gdpbpz" class="inline-links">soumato_ - FTN-NKNK</a>
+    <span class="inline-links">Sound Chimera - Laur</span>
+    <span class="inline-links">Space Hora Dub - OMFO</span>
+    <a href="https://soundcloud.com/xelea/specialhaikaimindgarden" class="inline-links">specialhaikai:mindgarden - xel</a>
+    <span class="inline-links">Spiral2005 (Psychoangel Hypermix)</span>
+    <span class="inline-links">Spoiled little brat - underscores</span>
+    <a href="https://soundcloud.com/comeandflipemoff/spongebob-and-patrick-use-the-secret-entrance-only-to-end-up-in-the-void" class="inline-links">spongebob and patrick use the secret entrance only to end up in the VOID - flipEMoff!!</a>
+    <span class="inline-links">Stage 1 (Celestial Variant) - mia cedeno</span>
+    <span class="inline-links">Stage 1 (Quasar Variant) - mia cedeno</span>
+    <span class="inline-links">Stage 3 (Celestial Variant) - mia cedeno</span>
+    <span class="inline-links">Stage 4 (Celestial Variant) - mia cedeno</span>
+    <span class="inline-links">Standby - Gutterpink</span>
+    <a href="https://soundcloud.com/c0ncernn/badussy" class="inline-links">starbucks employee vs. niche twitter personality @c0ncernn - leroy</a>
+    <span class="inline-links">Start of Yumenikki - Kikiyama</span>
+    <a href="https://soundcloud.com/cora-novoa/state-of-mind" class="inline-links">State of Mind - Cora Novoa</a>
+    <a href="https://soundcloud.com/leftfourdead/stateside" class="inline-links">statesidee - virgil</a>
+    <span class="inline-links">static dread (single version) - spiral staircase</span>
+    <a href="https://soundcloud.com/toyoyonoine/stayinandmaketracksinsteadof-1" class="inline-links">stayinandmaketracksinsteadofgoingtotheclub - toyod ine</a>
+    <a href="https://soundcloud.com/psyqui/still-in-my-heart" class="inline-links">Still in my heart feat. ぷにぷに電機 - PSYQUI, \u3077\u306B\u3077\u306B\u96FB\u6A5F</a>
+    <a href="https://soundcloud.com/frums/stop-motion" class="inline-links">stop-motion - Frums</a>
+    <span class="inline-links">Street Halo - Burial</span>
+    <a href="https://soundcloud.com/c0ncernn/stupid-hoe" class="inline-links">stupid hoe - leroy</a>
+    <span class="inline-links">stupid horse - 100 gecs</span>
+    <span class="inline-links">Subete No Mono No Owari Wa Sugu Ni Yattekuru.7 - Rory in early 20s</span>
+    <span class="inline-links">Subterranean Homesick Alien - Radiohead</span>
+    <span class="inline-links">Sugar/Tzu - black midi</span>
+    <a href="https://soundcloud.com/unicoroom/sugoi-koto" class="inline-links">sugoi koto - Yunishitsu</a>
+    <span class="inline-links">SUKA BLYAT - BOUNSTER</span>
+    <a href="https://soundcloud.com/xaevtheworld/summer-fling_xaev_175_edit" class="inline-links">SUMMER FLING_XAEV_175_EDIT - sharpenedswords.com</a>
+    <span class="inline-links">Summer Overdose - Rezlaine &amp; Nosgov</span>
+    <span class="inline-links">SUPERPREDATOR - blednost.</span>
+    <a href="https://soundcloud.com/nh_supaia/supire-aquaphilia-vip" class="inline-links">Supire - Aquaphilia VIP</a>
+    <span class="inline-links">Surrender (feat. Dynastic) - DJ Re:code</span>
+    <span class="inline-links">Survivor’s Guilt - Vylet Pony</span>
+    <a href="https://soundcloud.com/rrthielnc/switchpalace" class="inline-links">switch palace - what a mario world [SPC700] - RRThiel</a>
+    <a href="https://soundcloud.com/ta1lsd0ll/sauce-poke-king" class="inline-links">ta1lsd003 - ta1lsd0ll</a>
+    <a href="https://soundcloud.com/ta1lsd0ll/the-long-lasting-non-existent-joke-about-a-genre-graveyard" class="inline-links">ta1lsd021 - ta1lsd0ll</a>
+    <a href="https://soundcloud.com/ta1lsd0ll/ta1lsd025" class="inline-links">ta1lsd025 - ta1lsd0ll</a>
+    <a href="https://soundcloud.com/ta1lsd0ll/the-joke-that-went-too-far" class="inline-links">ta1lsd030 - ta1lsd0ll</a>
+    <span class="inline-links">Take Five - The Dave Brubeck Quartet</span>
+    <a href="https://soundcloud.com/xaev/silence" class="inline-links">TAKE-ME-AWAY ˢᵒ ʷʰʸ ᵗʳʸ ᵗᵒ ᶠⁱᵍʰᵗ ⁱᵗ? - xaev</a>
+    <a href="https://soundcloud.com/tr1nket/talent-show" class="inline-links">talent show - trinket</a>
+    <a href="https://soundcloud.com/metac0re/talk2me" class="inline-links">TALK 2 ME - metacore</a>
+    <a href="https://soundcloud.com/lynnstriker/talk" class="inline-links">Talk to Me Like You’re Moving On - Lynn Striker</a>
+    <span class="inline-links">Taras - OMFO</span>
+    <a href="https://soundcloud.com/goreshit/tatud-lolis" class="inline-links">tatu&#x27;d lolis - goreshit</a>
+    <span class="inline-links">Tatu&#x27;d Lolis (Extended Mix) - Goreshit</span>
+    <a href="https://soundcloud.com/steejen/dougie" class="inline-links">teach me how to dougie - steej</a>
+    <span class="inline-links">Tease - Harmful Logic &amp; Bee Oil</span>
+    <span class="inline-links">Tea’s Gone Cold Again - DaMixinStation</span>
+    <a href="https://soundcloud.com/hentaixtreme/tekkenost-1" class="inline-links">Tekken.OST - HentaiXtreme</a>
+    <a href="https://soundcloud.com/crankybb/tell-me" class="inline-links">tell me - crank</a>
+    <span class="inline-links">Temp Is Rising - R3T3P</span>
+    <a href="https://soundcloud.com/metac0re/10s" class="inline-links">TEN SECONDS TIL I GET #$@!* - metacore</a>
+    <a href="https://soundcloud.com/pinkneontokyo/tenmatenma-septemberpntss0204" class="inline-links">TenmaTenma - September[PNTSS0204] - Tenma Tenma</a>
+    <span class="inline-links">TERRAIN FUNK - kadyrali</span>
+    <span class="inline-links">Terrorist - Geehee</span>
+    <span class="inline-links">Test Me (feat. Roadside Barrers) - Superior Cornrows</span>
+    <span class="inline-links">Tha - Aphex Twin</span>
+    <a href="https://soundcloud.com/1chixie/a1-p4" class="inline-links">that face when your friend dies of hepatitis... #YOLO - ikndy</a>
+    <span class="inline-links">that&#x27;s just the difference between you and me - gingus</span>
+    <span class="inline-links">The Anatomy of Time - neuronist</span>
+    <a href="https://soundcloud.com/hiimtype_r/type-r-the-bishop" class="inline-links">The Bishop - Type R</a>
+    <a href="https://soundcloud.com/steejen/bitch" class="inline-links">the bitch phone rang, its for you - steej</a>
+    <a href="https://soundcloud.com/a2k3n1pwnage/the-bright-side-kity-bootleg" class="inline-links">the bright side (kity bootleg)</a>
+    <a href="https://soundcloud.com/c0ncernn/the-dariacore-to-ytp-pipeline" class="inline-links">the dariacore to YTP pipeline - leroy</a>
+    <span class="inline-links">The Dark Field - Aekhloria</span>
+    <span class="inline-links">The Dark World - Kikiyama</span>
+    <a href="https://soundcloud.com/momonesakai/overture" class="inline-links">the dearest person i’ve ever met - momone</a>
+    <a href="https://soundcloud.com/leppycolon3/total-hate-remix" class="inline-links">THE DESTROYER - TOTAL HATE (REMIX) - leppy:3</a>
+    <span class="inline-links">The German Saw - Justin Keyz &amp; luvvtige</span>
+    <span class="inline-links">The Greatest - Apothekker</span>
+    <a href="https://soundcloud.com/makiroll/prefectpresident" class="inline-links">the hard-working prefect president! - 〜．｡○✩ 𝕙𝕚𝕟𝕒 ✩○。．〜</a>
+    <span class="inline-links">The House (Trapped)</span>
+    <span class="inline-links">the i can go home... - Datfootdive</span>
+    <a href="https://soundcloud.com/toyoyonoine/the-initial-fare-is-not-required-for-subway-rides-in-western-jp" class="inline-links">the initial fare is not required for subway rides in western jp - toyod ine</a>
+    <a href="https://soundcloud.com/c0ncernn/joke" class="inline-links">the joke is on you - leroy</a>
+    <span class="inline-links">The Less I Know The Better - Tame Impala</span>
+    <span class="inline-links">The Moment - Tame Impala</span>
+    <span class="inline-links">The Neon Sign World - Kikiyama</span>
+    <span class="inline-links">The Now Now and Never - what is your name?</span>
+    <a href="https://soundcloud.com/samwaitin/the-one" class="inline-links">THE ONE - SAM WAITIN</a>
+    <span class="inline-links">The Power - Diztorted</span>
+    <span class="inline-links">The Race Is About To Begin - black midi</span>
+    <span class="inline-links">The Snowy World - Kikiyama</span>
+    <span class="inline-links">The Stenographer (Demo) - Relient K</span>
+    <a href="https://soundcloud.com/leumas_music/the-track-of-all-time-leumas" class="inline-links">the track of all time (leumas remix)</a>
+    <span class="inline-links">The Wallflower Equation - Vylet Pony</span>
+    <span class="inline-links">themes (learning) - asoookha</span>
+    <a href="https://soundcloud.com/yatashi-gang-63564467/then-die" class="inline-links">then die - yatashigang</a>
+    <span class="inline-links">Then it makes u happy - Clogo</span>
+    <span class="inline-links">There Are No Angels Here. - Goreshit</span>
+    <span class="inline-links">These Dreams - Jim Croce</span>
+    <span class="inline-links">(They Long To Be) Close To You - Carpenters</span>
+    <a href="https://soundcloud.com/m1zukuage/fourgirlsandi" class="inline-links">They who could have been something &amp; yet I&#x27;m still looking for myself - m1zukuAge</a>
+    <a href="https://soundcloud.com/c0ncernn/theyfriend" class="inline-links">theyfriend - leroy</a>
+    <span class="inline-links">Thick of HiT (feat. o96o) - qaydrin</span>
+    <span class="inline-links">This song is a birthday special, And im into it!!! - Clogo</span>
+    <a href="https://soundcloud.com/coltranecore/this-train-going-nowhere" class="inline-links">this train going nowhere - coltrane</a>
+    <span class="inline-links">three_niGHTS - marshall4</span>
+    <a href="https://soundcloud.com/kuro-429308535/tick-tock-2" class="inline-links">tick tock - lovekurousa</a>
+    <span class="inline-links">Time 2 Stack - Superior Cornrows</span>
+    <span class="inline-links">Time Is Ticking - Jiyagi</span>
+    <a href="https://soundcloud.com/xaev/time-limit" class="inline-links">Time limit - xaev, mopearound</a>
+    <a href="https://soundcloud.com/gay-jazz/tinashe-nasty" class="inline-links">Tinashe - Nasty (junebug florum Remix) - GAY JAZZ</a>
+    <a href="https://soundcloud.com/vrif250/g-10" class="inline-links">tired of these yet? PART 3 - vrif</a>
+    <a href="https://soundcloud.com/wenwen2/toki-casual-is-insane" class="inline-links">toki casual is insane - wenwen2</a>
+    <span class="inline-links">Tokyo Metro - Emray</span>
+    <span class="inline-links">torment - lexycat</span>
+    <a href="https://soundcloud.com/goreshit/toromi-hearts-2" class="inline-links">toromi hearts 2 - goreshit</a>
+    <span class="inline-links">Toromi Start! - rehirable</span>
+    <span class="inline-links">Touch - Daft Punk &amp; Paul Williams</span>
+    <a href="https://soundcloud.com/postm4n/trade-offer" class="inline-links">trade offer - the postman, haunt</a>
+    <span class="inline-links">Tragedy - STOMACH BOOK</span>
+    <span class="inline-links">Trans Balkan Express - OMFO</span>
+    <span class="inline-links">Trans-Tokyo Express - DJ TECHNORCH</span>
+    <span class="inline-links">Triangles - TOKYOPILL</span>
+    <span class="inline-links">Tropical Nights - GnB Chili</span>
+    <span class="inline-links">TRY ANOTHER - fresh jerma, lilidicium</span>
+    <a href="https://soundcloud.com/c0ncernn/turmoiled" class="inline-links">turmoiled - leroy</a>
+    <a href="https://soundcloud.com/973badvibezgirl/turn-up-or-die-2026-live-edit" class="inline-links">TURN UP OR DIE &#x27;26 LIVE EDIT - @973badvibezgirl</a>
+    <a href="https://soundcloud.com/laurel-572942456/luv" class="inline-links">Turn-up-the-LUV&lt;3 - laurel</a>
+    <a href="https://soundcloud.com/lucasu09/tweeting-about-yoou" class="inline-links">tweeting about you - lucasu09</a>
+    <a href="https://soundcloud.com/futonnice/twinkle-cascade" class="inline-links">twinkle_cascade - FTN-NKNK</a>
+    <span class="inline-links">u cant stop me nyaaaa (centrix) - 14cellar</span>
+    <span class="inline-links">U Look Lonely - metacore</span>
+    <a href="https://soundcloud.com/nitorikawashiro/stop-being-gay" class="inline-links">...U. N. Owen was her? - nitori</a>
+    <span class="inline-links">unauthorized access - FARZÆD &amp; RIMA</span>
+    <a href="https://soundcloud.com/gutterpink/underground-internet-culture" class="inline-links">Underground Internet culture - Gutterpink</a>
+    <a href="https://soundcloud.com/xaev/underwater" class="inline-links">UNDERWATER (xaev Remix) - Hylen, Hatsune Miku, xaev</a>
+    <a href="https://soundcloud.com/ogden43/unexpected-consequences" class="inline-links">unexpected consequences - Ogden43</a>
+    <span class="inline-links">Unisil - SOPHIE</span>
+    <span class="inline-links">UNMELODISCHE ABFAHRT NACH QUIETCHHAUSEN - Apothekker</span>
+    <a href="https://soundcloud.com/rreali/until-next-time" class="inline-links">until next time - reali</a>
+    <span class="inline-links">Untrue - Burial</span>
+    <span class="inline-links">Untrust u - trndytrndy</span>
+    <span class="inline-links">Uranus Runes V2 - Emray</span>
+    <a href="https://soundcloud.com/breakqoresux/usao-got-it-bad" class="inline-links">USAO - Got It Bad - sweetheart</a>
+    <a href="https://soundcloud.com/kirairi3/useless" class="inline-links">useless - きらいり</a>
+    <span class="inline-links">Using You - Mars Argo</span>
+    <span class="inline-links">Utopia Must Fall (The Old Castle) - datassette</span>
+    <span class="inline-links">Vacation, Asphyxia, Vacation - The Ladies</span>
+    <span class="inline-links">Vacillate - Oliver Buckland</span>
+    <a href="https://soundcloud.com/saephbass/sets/verdant" class="inline-links">verdant - SAEPH</a>
+    <span class="inline-links">Very Important Beep - DJ TECHNORCH</span>
+    <span class="inline-links">Vicinity Of Obscenity - System Of A Down</span>
+    <a href="https://soundcloud.com/pixel-tries-to-animate/violet-like-the-world-is-0urs-randy-pixel-edit" class="inline-links">Violet - like the world is 0URS [+ randy] (Pixel Edit)</a>
+    <span class="inline-links">Virgin In (feat. Uchu*Kurage) - DJ TECHNORCH</span>
+    <a href="https://soundcloud.com/c0ncernn/virginityrockstar" class="inline-links">virginity rockstar - leroy</a>
+    <span class="inline-links">Vitality Glitch - Vylet Pony</span>
+    <a href="https://soundcloud.com/dandeless/pabat-2023-grode" class="inline-links">[vivid/stasis | PABAT! 2023] grode - dandeless</a>
+    <a href="https://soundcloud.com/chokobread/voice-meter-beat" class="inline-links">voice meter beat - CHOKOBREAD</a>
+    <span class="inline-links">Voll Raus, Volles Pfund Vorraus! - Apothekker</span>
+    <span class="inline-links">Vordhosbn - Aphex Twin</span>
+    <a href="https://soundcloud.com/unbeyond-anthologies/countryfolx" class="inline-links">Vorso, euphee, djeb, Popbot - CoUNTrYfolx</a>
+    <span class="inline-links">Vultures - John Mayer</span>
+    <a href="https://soundcloud.com/greenm4n/twink-music-anthem" class="inline-links">W2-6: twink music anthem - GreenM4n</a>
+    <span class="inline-links">Waiting On the World to Change - John Mayer</span>
+    <a href="https://soundcloud.com/frums/wake-up" class="inline-links">Wake Up - Frums</a>
+    <span class="inline-links">Wake Up - Rage Against the Machine</span>
+    <span class="inline-links">Walk in the cold - DAYERTEQ</span>
+    <a href="https://soundcloud.com/c0ncernn/wants-mom-to-know-she-looks-cool-and-doesnt-plan-on-changing" class="inline-links">wants mom to know she looks cool and doesn&#x27;t plan on changing - leroy</a>
+    <a href="https://soundcloud.com/oeiauw/warmer-winter" class="inline-links">warmer winter - oeiauw</a>
+    <a href="https://soundcloud.com/halospit/warmth" class="inline-links">warmth - halospit</a>
+    <a href="https://soundcloud.com/metac0re/pop-it" class="inline-links">WATCH ME POP IT!! ☆ - metacore</a>
+    <span class="inline-links">Wayward Princess (Extra) - Coakira</span>
+    <span class="inline-links">We Could B Strangers Again - metacore</span>
+    <span class="inline-links">We Disappear (Remaster 2023) - Jon Hopkins</span>
+    <a href="https://soundcloud.com/c0ncernn/we-love-your-vibe" class="inline-links">we love your vibe - leroy</a>
+    <a href="https://soundcloud.com/xaev/respawn" class="inline-links">we respawn - xaev</a>
+    <span class="inline-links">We&#x27;re all f****d in the head, alone and depressed - takahiro(FKS)</span>
+    <span class="inline-links">WE&#x27;RE GONNA DIE YOUNG! - Apothekker</span>
+    <span class="inline-links">Weird Fishes / Arpeggi - Radiohead</span>
+    <span class="inline-links">Welcome To Hell - black midi</span>
+    <span class="inline-links">Welcome To Japan - The Strokes</span>
+    <a href="https://soundcloud.com/xiv_remains/alone-and-depressed" class="inline-links">we’re all fucked in the head, alone and depressed - takahiro.fks</a>
+    <a href="https://soundcloud.com/whadmusic/whad-im-still-the-same" class="inline-links">whad - im still the same!!!! &gt;.&lt;</a>
+    <span class="inline-links">What Angel Wakes Me - Masayoshi Soken</span>
+    <a href="https://soundcloud.com/furtrash/what-the-devils" class="inline-links">what the devils????? - fur:trash</a>
+    <a href="https://soundcloud.com/logic1000/logic1000-what-you-like-feat" class="inline-links">What You Like - Logic1000</a>
+    <a href="https://soundcloud.com/kikimora444/whats-your-number-ft-pxpqq" class="inline-links">what&#x27;s your number? ft pxpqq - kikimora</a>
+    <span class="inline-links">Whatcha Gonna Do with It - Family Force 5</span>
+    <a href="https://soundcloud.com/comptonhikikomori/when-i-look-into-a-mirror-i" class="inline-links">when I look into a mirror, I don&#x27;t recognize the person in the reflection at all, so I turn away. - I.W.</a>
+    <span class="inline-links">Where did you fall - underscores</span>
+    <span class="inline-links">Who Did You Think I Was (Live at the House of Blues, Chicago, IL, 09/22/05) - John Mayer Trio</span>
+    <span class="inline-links">Who We Were - Mad Scientists</span>
+    <a href="https://soundcloud.com/momonesakai/why-did-i-enter-the-art-course" class="inline-links">why did i enter the art course - momone</a>
+    <span class="inline-links">Why Georgia - John Mayer</span>
+    <span class="inline-links">Wild Side (Anime Version) - ALI</span>
+    <span class="inline-links">Wildcat - Five Iron Frenzy</span>
+    <a href="https://soundcloud.com/c0ncernn/nrc" class="inline-links">will work for food - leroy</a>
+    <a href="https://soundcloud.com/tayl0rz/willowremixremix" class="inline-links">willow remix remix - TAYL0RZ</a>
+    <span class="inline-links">Wilton, Clarkson, James - Graham Kartna</span>
+    <a href="https://soundcloud.com/chokobread/windows-vista-dub" class="inline-links">windows vista dub - CHOKOBREAD</a>
+    <a href="https://soundcloud.com/user11142692/winds-of-monaco-featuring-amir-j" class="inline-links">Winds Of Monaco (featuring Amir J) - BobbyLevon Asur</a>
+    <span class="inline-links">Winter Warmer - Jeff Appleton</span>
+    <a href="https://soundcloud.com/themetaroom/wisp-synthesis" class="inline-links">wisp synthesis - Metaroom</a>
+    <a href="https://soundcloud.com/tononto/happy-song-by-a-happy-guy-to-a-happy-girl" class="inline-links">𝐖𝐈𝐓𝐇𝐎𝐔𝐓\𝐘𝐎𝐔. [𝙩𝙝𝙚_𝙂𝙊𝙇𝘿𝙀𝙉.𝙀𝘿𝙄𝙏𝙄𝙊𝙉?!]. - heitonto</a>
+    <span class="inline-links">Wizards - xaev &amp; mopearound</span>
+    <span class="inline-links">Wonderland - Caravan Palace</span>
+    <a href="https://soundcloud.com/c0ncernn/s3-e10-worlds-sourest-honey" class="inline-links">world&#x27;s sourest honey - leroy</a>
+    <a href="https://soundcloud.com/lookatcurren/worldwidesuperstar" class="inline-links">worldwidesuperstar - .｡*ﾟ+.*.</a>
+    <a href="https://soundcloud.com/fuluca/thanks-curren" class="inline-links">worldwidesuperstar (fuluca flip) - .｡*ﾟ+.*.Curren｡+..｡*ﾟ+</a>
+    <a href="https://soundcloud.com/sxth2/wow" class="inline-links">wow - svnth</a>
+    <a href="https://soundcloud.com/satan-lilith-chain/wtf-is-a-dariacore" class="inline-links">wtf is a dariacore - satan &amp; lilith chain</a>
+    <a href="https://soundcloud.com/kokomisavestheworld/spectralhusk" class="inline-links">x18 - &lt;* ))&gt;&lt;&lt;</a>
+    <a href="https://soundcloud.com/gakid000/xcret-2" class="inline-links">Xcret - Gaki</a>
+    <span class="inline-links">XD - DJ UNIVXRSEL</span>
+    <a href="https://soundcloud.com/deltarunewishuponastar/give-xnq-money-they-need-it" class="inline-links">xnq needs money (read description) - Autumn64</a>
+    <span class="inline-links">Xtal - Aphex Twin</span>
+    <a href="https://soundcloud.com/kur0myx/xx_bl00db4th_xx" class="inline-links">xX_BL00DB4TH_Xx - kur0myx</a>
+    <span class="inline-links">xXXi_wud_nvrstøp_ÜXXx - 100 gecs</span>
+    <span class="inline-links">Yaderi - Rory in early 20s</span>
+    <a href="https://soundcloud.com/h3llblade/yane-kara-ochiru-w-dj-inxflaxre" class="inline-links">yane kara ochiru w/ dj inxflaxre (ON ALL PLATFORMS) - h3llblade</a>
+    <a href="https://soundcloud.com/comeandflipemoff/yeah-we-just-chillin-its-just-that-this-van-is-coming-towards-us-and-were-about-to-die" class="inline-links">yeah we just chillin, its just that this van is coming towards us and we&#x27;re about to die - flipEMoff!!</a>
+    <a href="https://soundcloud.com/iconeri/brazillian-sidekick" class="inline-links">Yo fav sidekick - Icon Eri</a>
+    <a href="https://soundcloud.com/natsucore255/yona-yona-journey" class="inline-links">⟡.·yonα yonα jδurney✧ 。 - Natsu</a>
+    <span class="inline-links">You Are Eating My Rotten Dick - QURELESS</span>
+    <a href="https://soundcloud.com/enigmadubz/you-are-not-a-badman-hypho-pav4n" class="inline-links">You Are Not a Badman (with Hypho x PAV4N) - ENiGMA Dubz</a>
+    <span class="inline-links">You Are Now Legally a Bird - Pascal Michael Stiefel</span>
+    <span class="inline-links">You Get Me High - EQUAL2 &amp; R3T3P</span>
+    <span class="inline-links">You Probably Shouldn&#x27;t Move Here - Five Iron Frenzy</span>
+    <span class="inline-links">Your Clothes - Jane Remover</span>
+    <span class="inline-links">Your favorite sidekick (feat. 8485) - underscores</span>
+    <a href="https://soundcloud.com/komatosan/your_first_take" class="inline-links">your first take - komato</a>
+    <a href="https://soundcloud.com/rreali/we-love-your-hi-tech" class="inline-links">your hi tech is showing - reali</a>
+    <a href="https://soundcloud.com/madoxy/yummy" class="inline-links">yummy2themax - madoxy</a>
+    <span class="inline-links">zeke didn&#x27;t &quot;invent dariacore&quot;, i did - coltrane</span>
+    <a href="https://soundcloud.com/poplavor/gloomy-flash" class="inline-links">Zekk &amp; poplavor - Gloomy Flash (feat. mami) - poplavor, Zekk</a>
+    <a href="https://soundcloud.com/frums/zephyrs" class="inline-links">Zephyrs - Frums</a>
+    <a href="https://soundcloud.com/yvkvnvmvyvzvwv/c04d206d-eaac-4016-a395-fb8999b2ab7b" class="inline-links">.｡ﾟ+..｡.:*･.:*(｡+♡( ´∩•͈ω•͈∩` )♡+｡)*:.･*:.｡.+.ﾟ - 宮//シ//尺//雪//里//予</a>
+    <span class="inline-links">Лебединая - Bianka &amp; Maks Lorens</span>
+    <a href="https://soundcloud.com/6060600202resu/rs6mevifnwcp" class="inline-links">ㅇㅅㅇ - VENETIAN SUNEOASS</a>
+    <a href="https://soundcloud.com/sistersbop/gianabounce1" class="inline-links">⠼⠁ - giana</a>
+    <a href="https://soundcloud.com/gcm2474/bw7" class="inline-links">⮫ - GCM2474</a>
+    <a href="https://soundcloud.com/yumeka04/ymjeoumtjd" class="inline-links">あ - ゆめか04</a>
+    <a href="https://soundcloud.com/144prog/gabber" class="inline-links">おちゃめ機能 (144edit) - 144p</a>
+    <a href="https://soundcloud.com/deka0w0/remakever" class="inline-links">ご注文はremakeですか？（発注ミスver） - デカ竹林</a>
+    <a href="https://soundcloud.com/h-e-incorporated/the-fastest-love-song" class="inline-links">すてらべえ - The Fastest Love Song - Tsugihagi Reuploads</a>
+    <a href="https://soundcloud.com/aroi_ura/remixwav" class="inline-links">【ずんだもんカバー】【激やば】【ついにはじまりました】オドループ 【REMIX】【は？】【リミックスなめとんのかボケ】 - racc</a>
+    <span class="inline-links">៙ ̮̪̘.̴̛̀͐͊͐͛̂̈̑̀͗̾̽́́̎͝ ͊̓̉̑̐̏̀͛̔͗̀̒̓̅̀̚̕͝ ̛̋̎̑̾͑͗͛͐̀̉̂͊̐̓̉͑̄̐͗̀̈́́̄ ♯ ៙ — ななななMonday Moods ̔ͩ͒̉̔ ̔ͩ͒̉̔ ̔ͩ͒̉̔ ໂ 月曜日の気分 - rukiawaa</span>
+    <a href="https://soundcloud.com/deka0w0/cswngqyzimyq" class="inline-links">まぞくと奇跡とさくらの町 - デカ竹林</a>
+    <a href="https://soundcloud.com/ropi-933950388/iqhocjuziut9" class="inline-links">アーメン数 - ňдgձⅡκi＆女児向けBreakcore</a>
+    <a href="https://soundcloud.com/frums/remnants-of-turing" class="inline-links">チューリングの跡 - Frums</a>
+    <a href="https://soundcloud.com/nagisaaaa/4a-1" class="inline-links">ドナときも4 - がくがく</a>
+    <a href="https://soundcloud.com/a2two/donatokimo" class="inline-links">ドナときも。 - あ２</a>
+    <span class="inline-links">ベノム(feat. flower) - Kairiki Bear</span>
+    <a href="https://soundcloud.com/pinkneontokyo/emotionalprism" class="inline-links">ミカヅキBIGWAVE - Emotional Prism 感情的なプリズム [PNTSS0202]</a>
+    <a href="https://soundcloud.com/unicoroom/lolicore-edit" class="inline-links">ラ・ン・プでリセット! (Lolicore Edit) - ゆに室</a>
+    <a href="https://soundcloud.com/futonnice/bitcrusher" class="inline-links">上海bitcrusher - FTN-NKNK</a>
+    <a href="https://soundcloud.com/dekaibutu/98496360-c711-430a-b0d2-f71bf177cdae" class="inline-links">少女セミ - デカい怪物、ビッグカイブツ</a>
+    <a href="https://soundcloud.com/gakid000/sunnnnn" class="inline-links">星ッ！！ - Gaki</a>
+    <a href="https://soundcloud.com/lactar1uz/feat-killermachine" class="inline-links">残響のレゾナンス feat.KILLERMACHINE - Lactar1uz</a>
+    <a href="https://soundcloud.com/macroblank/sets/hzozqbgfug9r" class="inline-links">色 あ せ た エ コ ー - Macroblank</a>
+    <a href="https://soundcloud.com/b1u3r4ng3r/ep1" class="inline-links">🔵</a>
+    <a href="https://soundcloud.com/keelepeele/bfc7a130-af3f-40ee-ae22-ac3e8796eaa2" class="inline-links">(untitled) - keelepeele</a>
+    <a href="https://soundcloud.com/noah_b4lloon/noahcore4" class="inline-links">(untitled) - B4LLooN</a>
+    <a href="https://soundcloud.com/townshipmusicofficial/get2work-hoe" class="inline-links">(untitled) - Township</a>
+    <a href="https://soundcloud.com/vonila/itisnewyearsright" class="inline-links">(untitled) - vonila</a>
+    <a href="https://soundcloud.com/1ssh/ish007" class="inline-links">(untitled) - ish</a>
+    <a href="https://soundcloud.com/yaguruma_a/trust-you" class="inline-links">(untitled) - yaguruma_</a>
+    <a href="https://soundcloud.com/3soju-dariacore/s1-e2-world5" class="inline-links">(untitled) - 絵素銃 3D</a>
+    <a href="https://soundcloud.com/babyshiter82/comp" class="inline-links">(untitled) - BS82</a>
+  </div>
+</body>
