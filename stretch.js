@@ -124,7 +124,9 @@ class DSEffects{
   }
   idleMotion(){
     if(this.pendingMotion!==-1){if(this.pendingMotion!==this.motion){this.motion=this.pendingMotion;this.motionTicks=-1;}this.pendingMotion=-1;}
-    const e=this.owner,t=++this.motionTicks,dx=e.bounds[2]-e.bounds[0],dy=e.bounds[3]-e.bounds[1],r=this.random;
+    const e=this.owner,t=++this.motionTicks,r=this.random;
+    if(this.motion===6&&t===0)e.keepAbove=true;
+    const floor=e.keepAbove?e.mainTop():e.bounds[1],dx=e.bounds[2]-e.bounds[0],dy=e.keepAbove?Math.min(e.bounds[3]-floor,2*(e.restAnchor[1]-floor)):e.bounds[3]-floor;
     const phase=ratio(t%60,0,60),s=sin(div(phase*65535,Q));
     switch(this.motion){
       case 0:if(t===0)e.offset=[0,0];break;
@@ -181,7 +183,7 @@ const node=p=>({p:[...p],rest:[...p],v:[0,0],f:[0,0],invMass:Q});
 const link=(a,b)=>({a,b,rest:[a.p[0]-b.p[0],a.p[1]-b.p[1]]});
 class SoftSVG{
   constructor(shapes){
-    this.points=[];this.groups=[];this.drag=null;this.offset=[0,0];this.obstacles=[];
+    this.points=[];this.groups=[];this.drag=null;this.offset=[0,0];this.obstacles=[];this.keepAbove=true;
     const lo=world(0,191/192*520),hi=world(255/256*800,0);this.bounds=[lo[0],lo[1],hi[0],hi[1]];
     this.anchor=node([0,0]);this.anchor.invMass=410;this.restAnchor=[0,0];
     for(const shape of shapes)for(const contour of shape.contours){
@@ -218,6 +220,7 @@ class SoftSVG{
   // element through the one face the anchor is on: per-point nearest edges let
   // neighbours pop out opposite sides and wrap the element in chords.
   collide(n){this.obstacles.forEach((r,i)=>pushOut(n,r,this.faces[i]));}
+  mainTop(){return this.obstacles.reduce((top,r)=>r[3]<this.restAnchor[1]&&r[3]>top?r[3]:top,this.bounds[1]);}
   // A dropped (or idly thrown) drawing overlapping elements just bumps them:
   // strokes leave each element through the face the anchor is on. Only when
   // that would drag some stroke more than half the drawing's size from its
@@ -225,16 +228,20 @@ class SoftSVG{
   // drawing's size where the whole pose clears every element; failing that,
   // it steps out of the element it's in. Clearing every frame (or pushing out
   // of each element in turn) chained through the stacked link lists and flung
-  // it across the page.
+  // it across the page. While idle above the main box, detangling stays
+  // above its top edge so idle throws cannot drop below it.
   clearAnchor(){
+    const floor=this.keepAbove?this.mainTop():this.bounds[1],rescued=!this.drag&&this.keepAbove&&this.anchor.p[1]<floor;
+    if(rescued)this.anchor.p[1]=floor;
     this.faces=this.obstacles.map(r=>face(r,this.anchor.p));
-    if(this.drag||this.anchor.p.join()===this.settled)return;
+    if(this.drag||(!rescued&&this.anchor.p.join()===this.settled))return;
     const nodes=this.groups.flatMap(g=>g.nodes),a=this.restAnchor,p=this.anchor.p;
     const lo=[0,1].map(i=>a[i]-Math.min(...nodes.map(n=>n.rest[i]))),hi=[0,1].map(i=>Math.max(...nodes.map(n=>n.rest[i]))-a[i]);
-    const b=this.bounds,size=Math.min(lo[0]+hi[0],lo[1]+hi[1]);
-    if(caught(nodes.map(n=>[p[0]+n.rest[0]-a[0],p[1]+n.rest[1]-a[1]]),this.obstacles,this.faces)>size/2){
+    const b=[this.bounds[0],floor,this.bounds[2],this.bounds[3]],size=Math.min(lo[0]+hi[0],lo[1]+hi[1]);
+    if(rescued||caught(nodes.map(n=>[p[0]+n.rest[0]-a[0],p[1]+n.rest[1]-a[1]]),this.obstacles,this.faces)>size/2){
       const rects=this.obstacles.map(r=>[r[0]-hi[0],r[1]-hi[1],r[2]+lo[0],r[3]+lo[1]]);
-      const spot=freeSpot(p,rects,[b[0]+lo[0],b[1]+lo[1],b[2]-hi[0],b[3]-hi[1]],size)||freeSpot(p,this.obstacles,b,size);
+      const max=rescued?Infinity:size;
+      const spot=freeSpot(p,rects,[b[0]+lo[0],b[1]+lo[1],b[2]-hi[0],b[3]-hi[1]],max)||freeSpot(p,this.obstacles,b,max);
       if(spot){this.anchor.p=spot;this.faces=this.obstacles.map(r=>face(r,spot));}
     }
     this.settled=this.anchor.p.join();
@@ -273,7 +280,7 @@ class SoftSVG{
           const a=blend(g.nodes[i-1]),b=blend(g.nodes[i]);g.edges[i-1].rest=[a[0]-b[0],a[1]-b[1]];
         }
       }
-      this.drag=null;return;
+      this.drag=null;this.keepAbove=this.anchor.p[1]>=this.mainTop();return;
     }
     if(d.firstFrame){d.firstFrame=false;return;}
     d.ticks++;
@@ -290,7 +297,7 @@ class SoftSVG{
     const n=d.node;n.p=[...d.target];n.v=[0,0];n.f=[0,0];
     this.anchor.p=[Math.max(this.bounds[0],Math.min(this.bounds[2],d.target[0]+d.offset[0])),Math.max(this.bounds[1],Math.min(this.bounds[3],d.target[1]+d.offset[1]))];
   }
-  reset(){this.drag=null;for(const g of this.groups)for(const n of g.nodes){n.p=world(n.output.ox,n.output.oy);n.rest=[...n.p];n.v=[0,0];n.f=[0,0];}this.centerAnchor();this.restAnchor=[...this.anchor.p];this.offset=[0,0];this.measureAnchors(0);this.measureEdges(true);const enabled=this.idleEnabled;this.behavior=new DSEffects(this);this.effects=this.behavior.held;this.behavior.idleEnabled=enabled;this.sync();}
+  reset(){this.drag=null;this.keepAbove=true;for(const g of this.groups)for(const n of g.nodes){n.p=world(n.output.ox,n.output.oy);n.rest=[...n.p];n.v=[0,0];n.f=[0,0];}this.centerAnchor();this.restAnchor=[...this.anchor.p];this.offset=[0,0];this.measureAnchors(0);this.measureEdges(true);const enabled=this.idleEnabled;this.behavior=new DSEffects(this);this.effects=this.behavior.held;this.behavior.idleEnabled=enabled;this.sync();}
   sync(){for(const g of this.groups)for(const n of g.nodes){const [x,y]=screen(n.p);Object.assign(n.output,{x,y,vx:n.v[0]*96/focal*800/256,vy:-n.v[1]*96/focal*520/192,held:this.drag?.node===n});}}
   tick(){
     this.behavior.tick();
