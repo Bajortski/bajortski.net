@@ -88,7 +88,7 @@ document.addEventListener('keydown', e => {
 const SITE_HEADER = `<table class="header">
   <tr>
     <td colspan="5" rowspan="1" class="width-auto">
-      <h1 class="title"><a class="no-underline" href="${SITE_ROOT}index.html"><span>⠁</span><span>⠠</span></a></h1>
+      <h1 class="title"><a class="no-underline" href="${SITE_ROOT}index.html" style="display: flex; justify-content: space-between; width: 100%;"><span>⠁</span><span style="margin-top: 0;">⠠</span></a></h1>
     </td>
     <th>version</th>
     <td class="width-min" id="version-cell"></td>
